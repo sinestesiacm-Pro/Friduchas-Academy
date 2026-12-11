@@ -169,43 +169,50 @@ window.slideDefinitions = [
     cat: 'SLIDE 0C (REF) — APERTURA MODULO 1',
     title: 'Modulo 1: Foundation',
     desc: 'Apertura del primo modulo: anatomia, colorimetria, igiene e strumentazione.',
-    thumb: 'img/dark_model_highres.jpg',
-    refCrop: 'ref_crops/ref_slide_09.png',
-    render: () => `<div class="w-full h-full bg-[#000000] relative flex select-none overflow-hidden text-white">
-            <div class="absolute right-0 top-0 bottom-0 w-[44%] overflow-hidden z-0" style="clip-path: polygon(14% 0, 100% 0, 100% 100%, 0 100%);">
-              <img src="img/dark_model_highres.jpg" class="w-full h-full object-cover object-center" alt="Ritratto in penombra">
-              <div class="absolute inset-0" style="background: linear-gradient(to right, #000000 0%, rgba(0,0,0,0.55) 35%, rgba(0,0,0,0) 72%);"></div>
-            </div>
-
-            <div class="w-[62%] h-full flex flex-col justify-between p-10 md:p-14 z-20 relative">
-              <div class="flex justify-between items-center">
-                <p class="header-meta text-white/75" style="letter-spacing: 0.16em;">MODULO 1 &bull; FOUNDATION</p>
-                <p class="header-meta text-white/75" style="letter-spacing: 0.16em;">01</p>
-              </div>
+    thumb: 'img/sample_model_profile.jpg',
+    refCrop: 'ref_crops/ref_slide_03.png',
+    render: () => `<div class="w-full h-full bg-[#faf7f2] relative flex p-10 md:p-14 select-none overflow-hidden text-[#171412]">
+            <div class="w-[54%] h-full flex flex-col justify-between pr-6 z-20">
+              <p class="header-meta">MODULO 1 &bull; FOUNDATION</p>
 
               <div class="my-auto py-2">
-                <h2 class="serif-title text-white mb-4 pb-1 leading-[0.96]" style="font-size: clamp(34px, 4.2cqw, 80px);">
-                  Foundation<br><span style="color: #a55572; font-style: italic;">le basi scientifiche</span>
+                <svg width="64" height="20" viewBox="0 0 64 20" class="mb-4 overflow-visible" aria-hidden="true">
+                  <path d="M2,15.5 C15,12.2 33,6.2 58,4.2 C61.2,4.0 62.2,6.2 59.5,8.2 C47,13.6 25,16.4 6,17.4 C2.5,17.6 0.6,16.2 2,15.5 Z" fill="#f48fb1" opacity="0.34" style="filter: blur(1.2px);"></path>
+                  <path d="M5,14.8 C19,11.6 37,6.0 56.5,4.6 C59.4,4.4 60.2,6.5 57.6,8.0 C45,12.6 26,15.0 9,16.0 C5.6,16.2 3.8,15.3 5,14.8 Z" fill="#e5639c" opacity="0.52"></path>
+                  <path d="M20,12.2 C33,9.2 46,6.0 56.2,5.3 C58.3,5.2 58.8,6.8 56.8,7.9 C47.5,11.0 34,12.8 22,13.4 C19.5,13.5 18.6,12.6 20,12.2 Z" fill="#c93678" opacity="0.72"></path>
+                </svg>
+
+                <h2 class="serif-title text-[#171412] mb-5 pb-1 leading-[0.94] tracking-tight" style="font-size: clamp(36px, 4.6cqw, 88px);">
+                  Foundation<br><span class="pink-italic">le basi scientifiche</span>
                 </h2>
-                <p class="text-xs md:text-sm text-white/75 max-w-md leading-[1.55] mt-4">
+                <p class="text-xs md:text-sm text-[#292524] max-w-md leading-[1.55] mb-5">
                   Anatomia, colorimetria, igiene e strumentazione: il linguaggio tecnico che precede ogni gesto.
                 </p>
-                <div class="flex flex-wrap gap-x-4 gap-y-2 mt-6 max-w-lg text-[10px] uppercase tracking-wider text-white/70 font-semibold">
+                <div class="flex flex-wrap gap-x-3 gap-y-1.5 max-w-lg text-[10px] md:text-[11px] uppercase tracking-wider text-[#d8318a] font-semibold">
                   <span>1.1 Introduzione al PMU</span>
-                  <span class="text-[#d8318a]">&bull;</span>
+                  <span class="text-[#a55572]">&bull;</span>
                   <span>1.2 Anatomia e fisiologia</span>
-                  <span class="text-[#d8318a]">&bull;</span>
+                  <span class="text-[#a55572]">&bull;</span>
                   <span>1.3 Colorimetria</span>
-                  <span class="text-[#d8318a]">&bull;</span>
+                  <span class="text-[#a55572]">&bull;</span>
                   <span>1.4 Igiene e sicurezza</span>
-                  <span class="text-[#d8318a]">&bull;</span>
+                  <span class="text-[#a55572]">&bull;</span>
                   <span>1.5 Strumentazione</span>
                 </div>
               </div>
 
               <div class="flex items-center space-x-3">
                 <div class="w-10 h-[2px] bg-[#d8318a]"></div>
-                <p class="header-meta text-white/60" style="letter-spacing: 0.16em;">FRIDUCHAS ACADEMY &bull; MASTER PMU</p>
+                <p class="header-meta text-[#78716c]">FRIDUCHAS ACADEMY &bull; MASTER PMU</p>
+              </div>
+            </div>
+
+            <div class="absolute right-0 top-0 bottom-0 w-[50%] overflow-hidden z-10 pointer-events-none"
+                 style="-webkit-mask-image: linear-gradient(to right, transparent 0%, rgba(0,0,0,0.35) 10%, #000 28%); mask-image: linear-gradient(to right, transparent 0%, rgba(0,0,0,0.35) 10%, #000 28%);">
+              <img src="img/sample_model_profile.jpg" class="w-full h-full object-cover object-right" alt="Ritratto editoriale per apertura Modulo 1 Foundation">
+              <div class="absolute right-8 bottom-6 text-right">
+                <p class="serif-title leading-none" style="font-size: clamp(44px, 6.5cqw, 112px); color: #d8318a; opacity: 0.92;">01</p>
+                <p class="header-meta text-[#171412] mt-1">FOUNDATION</p>
               </div>
             </div>
           </div>`
@@ -1758,9 +1765,9 @@ window.slideDefinitions = [
     cat: 'SLIDE 20 (REF) — STATEMENT OBSIDIAN',
     title: '«Velocità, Pressione e Tensione a tre vie.»',
     desc: 'Sfondo nero puro (#000000) con modella in penombra a filo bordo destro e titolo editoriale Playfair Display.',
-    thumb: 'img/dark_model_highres.jpg',
+    thumb: 'img/slide09_model.jpg',
     refCrop: 'ref_crops/ref_slide_09.png',
-    render: () => `<div class="w-full h-full bg-[#000000] relative flex flex-col justify-between p-10 md:p-14 select-none overflow-hidden text-white">
+    render: () => `<div class="w-full h-full bg-[#261c21] relative flex flex-col justify-between p-10 md:p-14 select-none overflow-hidden text-white" style="background-image: radial-gradient(circle at 18% 26%, rgba(216, 49, 138, 0.12) 0%, transparent 55%);">
             <img src="img/slide09_model.jpg" class="absolute inset-0 w-full h-full object-cover object-right pointer-events-none select-none z-0" alt="Modella Statement">
 
             <div class="flex justify-between items-center z-20 relative">
@@ -2005,9 +2012,9 @@ window.slideDefinitions = [
     cat: 'SLIDE 24 (REF) — CONTROINDICAZIONI E CONSENSO',
     title: 'Controindicazioni e consenso informato',
     desc: 'Distinzione clinica tra controindicazioni assolute e relative; valore medico-legale dell\'anamnesi e del consenso.',
-    thumb: 'img/dark_model_highres.jpg',
+    thumb: 'img/slide09_model.jpg',
     refCrop: 'ref_crops/ref_slide_09.png',
-    render: () => `<div class="w-full h-full bg-[#000000] relative flex flex-col justify-between p-10 md:p-14 select-none overflow-hidden text-white">
+    render: () => `<div class="w-full h-full bg-[#261c21] relative flex flex-col justify-between p-10 md:p-14 select-none overflow-hidden text-white" style="background-image: radial-gradient(circle at 18% 26%, rgba(216, 49, 138, 0.12) 0%, transparent 55%);">
             <div class="flex justify-between items-center z-20 relative">
               <p class="header-meta text-white/75" style="letter-spacing: 0.16em;">LIMITI CLINICI E TUTELA LEGALE</p>
               <p class="header-meta text-white/75" style="letter-spacing: 0.16em;">MODULO 1 &nbsp;|&nbsp; FOUNDATION &nbsp;&nbsp; <strong class="text-white text-sm">24</strong></p>
@@ -2580,25 +2587,25 @@ window.slideDefinitions = [
     cat: 'SLIDE 32 (REF) — TABELLA DECISIONALE',
     title: 'Quale tecnica scegliere',
     desc: 'Tabella decisionale per pelle, fototipo e aspettativa: pelo, powder o combo.',
-    thumb: 'img/dark_model_highres.jpg',
-    refCrop: 'ref_crops/ref_slide_09.png',
-    render: () => `<div class="w-full h-full bg-[#000000] relative flex select-none overflow-hidden text-white">
-            <div class="absolute right-0 top-0 bottom-0 w-[42%] overflow-hidden z-0" style="clip-path: polygon(14% 0, 100% 0, 100% 100%, 0 100%);">
-              <img src="img/dark_model_highres.jpg" class="w-full h-full object-cover object-center" alt="Ritratto in penombra">
-              <div class="absolute inset-0" style="background: linear-gradient(to right, #000000 0%, rgba(0,0,0,0.55) 35%, rgba(0,0,0,0) 72%);"></div>
+    thumb: 'img/ai_cover_model.jpg',
+    refCrop: 'ref_crops/ref_slide_03.png',
+    render: () => `<div data-logo="signature" class="w-full h-full bg-[#faf7f2] relative flex select-none overflow-hidden text-[#171412]">
+            <div class="absolute right-0 top-0 bottom-0 w-[44%] bg-[#f5c8da] z-0 pointer-events-none cut-slide1-pink"></div>
+            <div class="absolute right-0 top-0 bottom-0 w-[41%] overflow-hidden z-10 pointer-events-none cut-slide1-photo">
+              <img src="img/ai_cover_model.jpg" class="w-full h-full object-cover" style="object-position: 50% 22%; filter: brightness(1.02) contrast(1.02) saturate(0.96);" alt="Ritratto beauty per scelta della tecnica">
             </div>
 
-            <div class="w-[64%] h-full flex flex-col justify-between p-10 md:p-14 z-20 relative">
+            <div class="w-[62%] h-full flex flex-col justify-between p-10 md:p-14 z-20 relative">
               <div class="flex justify-between items-center">
-                <p class="header-meta text-white/75" style="letter-spacing: 0.16em;">TABELLA DECISIONALE</p>
-                <p class="header-meta text-white/75" style="letter-spacing: 0.16em;"><strong class="text-white text-sm">32</strong></p>
+                <p class="header-meta">TABELLA DECISIONALE</p>
+                <p class="header-meta"><strong class="text-[#1c1917] text-sm">32</strong></p>
               </div>
 
               <div class="my-auto py-2 max-w-2xl">
-                <h2 class="serif-title text-white mb-4 pb-1 leading-[0.96]" style="font-size: clamp(28px, 3.1cqw, 60px);">
-                  Quale tecnica<br><span style="color: #a55572; font-style: italic;">scegliere</span>
+                <h2 class="serif-title text-[#171412] mb-4 pb-1 leading-[0.96]" style="font-size: clamp(28px, 3.1cqw, 60px);">
+                  Quale tecnica<br><span class="pink-italic">scegliere</span>
                 </h2>
-                <p class="text-xs md:text-sm text-white/75 leading-[1.55] mb-6">
+                <p class="text-xs md:text-sm text-[#292524] leading-[1.55] mb-6 max-w-lg">
                   La scelta non è estetica: dipende da pelle, pori, età e aspettativa. La tecnica segue la biologia, non il contrario.
                 </p>
 
@@ -2606,22 +2613,22 @@ window.slideDefinitions = [
                   <div class="flex items-start gap-4">
                     <span class="serif-title text-3xl leading-none text-[#d8318a] w-9 flex-shrink-0">01</span>
                     <div>
-                      <h4 class="text-[12px] font-bold uppercase tracking-wider text-white">Pelle normale o secca</h4>
-                      <p class="text-[11px] md:text-xs text-white/70 leading-snug mt-0.5">Pelo realistico: massima definizione del tratto e direzione naturale.</p>
+                      <h4 class="text-[12px] font-bold uppercase tracking-wider text-[#1c1917]">Pelle normale o secca</h4>
+                      <p class="text-[11px] md:text-xs text-[#57534e] leading-snug mt-0.5">Pelo realistico: massima definizione del tratto e direzione naturale.</p>
                     </div>
                   </div>
                   <div class="flex items-start gap-4">
                     <span class="serif-title text-3xl leading-none text-[#d8318a] w-9 flex-shrink-0">02</span>
                     <div>
-                      <h4 class="text-[12px] font-bold uppercase tracking-wider text-white">Pelle grassa o pori dilatati</h4>
-                      <p class="text-[11px] md:text-xs text-white/70 leading-snug mt-0.5">Powder Brows: il pixel resiste alla produzione sebacea e satura senza traumi.</p>
+                      <h4 class="text-[12px] font-bold uppercase tracking-wider text-[#1c1917]">Pelle grassa o pori dilatati</h4>
+                      <p class="text-[11px] md:text-xs text-[#57534e] leading-snug mt-0.5">Powder Brows: il pixel resiste alla produzione sebacea e satura senza traumi.</p>
                     </div>
                   </div>
                   <div class="flex items-start gap-4">
                     <span class="serif-title text-3xl leading-none text-[#d8318a] w-9 flex-shrink-0">03</span>
                     <div>
-                      <h4 class="text-[12px] font-bold uppercase tracking-wider text-white">Pelle matura o correzioni</h4>
-                      <p class="text-[11px] md:text-xs text-white/70 leading-snug mt-0.5">Combo Brows: pienezza tridimensionale e direzione del pelo nello stesso progetto.</p>
+                      <h4 class="text-[12px] font-bold uppercase tracking-wider text-[#1c1917]">Pelle matura o correzioni</h4>
+                      <p class="text-[11px] md:text-xs text-[#57534e] leading-snug mt-0.5">Combo Brows: pienezza tridimensionale e direzione del pelo nello stesso progetto.</p>
                     </div>
                   </div>
                 </div>
@@ -2629,7 +2636,7 @@ window.slideDefinitions = [
 
               <div class="flex items-center space-x-3">
                 <div class="w-10 h-[2px] bg-[#d8318a]"></div>
-                <p class="header-meta text-white/70" style="letter-spacing: 0.16em;">LA TECNICA SEGUE LA PELLE</p>
+                <p class="header-meta text-[#78716c]">LA TECNICA SEGUE LA PELLE</p>
               </div>
             </div>
           </div>`
@@ -2813,10 +2820,10 @@ window.slideDefinitions = [
     desc: 'Linee nette, iper-saturazione e viraggi a grigio: i tre errori tecnici che invecchiano una sopracciglia.',
     thumb: 'img/slide09_model.jpg',
     refCrop: 'ref_crops/ref_slide_09.png',
-    render: () => `<div class="w-full h-full bg-[#000000] relative flex select-none overflow-hidden text-white">
-            <div class="absolute right-0 top-0 bottom-0 w-[42%] overflow-hidden z-0" style="clip-path: polygon(14% 0, 100% 0, 100% 100%, 0 100%);">
-              <img src="img/slide09_model.jpg" class="w-full h-full object-cover" style="object-position: 50% 28%;" alt="Ritratto in penombra per gli errori tecnici">
-              <div class="absolute inset-0" style="background: linear-gradient(to right, #000000 0%, rgba(0,0,0,0.55) 35%, rgba(0,0,0,0) 72%);"></div>
+    render: () => `<div class="w-full h-full bg-[#261c21] relative flex select-none overflow-hidden text-white" style="background-image: radial-gradient(circle at 20% 30%, rgba(216, 49, 138, 0.11) 0%, transparent 55%);">
+            <div class="absolute right-0 top-0 bottom-0 w-[48%] overflow-hidden z-0" style="clip-path: polygon(16% 0, 100% 0, 100% 100%, 0 100%);">
+              <img src="img/slide09_model.jpg" class="w-full h-full object-cover object-right" style="filter: brightness(1.06) contrast(1.02);" alt="Ritratto per gli errori tecnici">
+              <div class="absolute inset-0" style="background: linear-gradient(to right, #261c21 0%, rgba(38,28,33,0.42) 24%, rgba(38,28,33,0) 58%);"></div>
             </div>
 
             <div class="w-[64%] h-full flex flex-col justify-between p-10 md:p-14 z-20 relative">
@@ -3028,12 +3035,12 @@ window.slideDefinitions = [
     cat: 'SLIDE 38 (REF) — CHIUSURA MODULO 2',
     title: 'La tecnica è un mezzo',
     desc: 'Chiusura del Modulo 2: il progetto viene prima del gesto tecnico. Prossimo modulo: Lips.',
-    thumb: 'img/sample_dark_model.jpg',
+    thumb: 'img/slide09_model.jpg',
     refCrop: 'ref_crops/ref_slide_09.png',
-    render: () => `<div class="w-full h-full bg-[#1a1618] relative flex select-none overflow-hidden text-white" style="background-image: radial-gradient(circle at 22% 38%, rgba(216, 49, 138, 0.09) 0%, transparent 56%);">
-            <div class="absolute right-0 top-0 bottom-0 w-[44%] overflow-hidden z-0" style="clip-path: polygon(14% 0, 100% 0, 100% 100%, 0 100%);">
-              <img src="img/sample_dark_model.jpg" class="w-full h-full object-cover" style="object-position: 50% 26%; filter: brightness(1.12) contrast(0.95) saturate(1.06);" alt="Ritratto in penombra per la chiusura del modulo brows">
-              <div class="absolute inset-0" style="background: linear-gradient(to right, #1a1618 0%, rgba(26,22,24,0.48) 32%, rgba(26,22,24,0) 70%);"></div>
+    render: () => `<div class="w-full h-full bg-[#261c21] relative flex select-none overflow-hidden text-white" style="background-image: radial-gradient(circle at 20% 34%, rgba(216, 49, 138, 0.11) 0%, transparent 56%);">
+            <div class="absolute right-0 top-0 bottom-0 w-[48%] overflow-hidden z-0" style="clip-path: polygon(16% 0, 100% 0, 100% 100%, 0 100%);">
+              <img src="img/slide09_model.jpg" class="w-full h-full object-cover object-right" style="filter: brightness(1.06) contrast(1.02);" alt="Ritratto editoriale per la chiusura del modulo brows">
+              <div class="absolute inset-0" style="background: linear-gradient(to right, #261c21 0%, rgba(38,28,33,0.42) 24%, rgba(38,28,33,0) 58%);"></div>
             </div>
 
             <div class="w-[64%] h-full flex flex-col justify-between p-10 md:p-14 z-20 relative">

@@ -99,8 +99,24 @@
       pointer-events: none;
       user-select: none;
     }
+    .slide-logo-safe-left {
+      right: auto;
+      left: 38.5cqw;
+      bottom: 2.0cqw;
+      width: 7.4cqw;
+      min-width: 72px;
+      max-width: 145px;
+    }
+    .slide-logo-safe-mid {
+      right: auto;
+      left: 44.5cqw;
+      bottom: 2.0cqw;
+      width: 7.4cqw;
+      min-width: 72px;
+      max-width: 145px;
+    }
     .slide-logo-on-light {
-      opacity: 0.3;
+      opacity: 0.48;
       mix-blend-mode: multiply;
     }
     .slide-logo-on-color {
@@ -254,14 +270,24 @@
         .replace(/\s+/g, ' ');
       if (/friduchas|master pmu|academy/i.test(plain)) return;
 
-      const isDark = /bg-\[#000000\]|bg-\[#1a1618\]|background-color:\s*#000000|background-color:\s*#0b090a/i.test(html);
+      const forceSignature = /data-logo="signature"/i.test(html);
+      const isDark = /bg-\[#000000\]|bg-\[#1a1618\]|bg-\[#261c21\]|background-color:\s*#000000|background-color:\s*#0b090a/i.test(html);
       const isBlush = /#F1B5CB|#f1b5cb/i.test(html);
+      const hasLeftPortrait = /<div class="w-\[(?:50|52|58)%\] h-full relative[\s\S]*?<img/i.test(html);
+      const hasRightFace = !hasLeftPortrait && /(?:slide03_clean_model|slide03_model_layer|slide05_macro_model|slide07_macro_eye|slide09_model|slide01_model_layer|ai_cover_model|sample_model_profile)/i.test(html);
       const hasRightImage = /absolute right-0[\s\S]*?<img/i.test(html);
-      const useWhiteDetail = isDark || isBlush || hasRightImage;
+      const useWhiteDetail = !forceSignature && (isDark || isBlush || (hasRightImage && !hasRightFace));
 
       const img = document.createElement('img');
       img.src = useWhiteDetail ? 'img/friduchas_logo_white_detail.png' : 'img/friduchas_logo_signature.png';
-      img.className = useWhiteDetail ? 'slide-logo slide-logo-on-color' : 'slide-logo slide-logo-on-light';
+      const posClass = hasRightFace
+        ? (/IL RITOCCO/i.test(plain) ? 'slide-logo-safe-mid' : 'slide-logo-safe-left')
+        : '';
+      img.className = [
+        'slide-logo',
+        posClass,
+        useWhiteDetail ? 'slide-logo-on-color' : 'slide-logo-on-light'
+      ].filter(Boolean).join(' ');
       img.alt = '';
       img.setAttribute('aria-hidden', 'true');
       container.appendChild(img);
