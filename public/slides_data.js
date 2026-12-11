@@ -1,16 +1,16 @@
 window.slideDefinitions = [
   {
-    num: '00',
-    cat: 'SLIDE 00 (REF) — COPERTINA',
+    num: '01',
+    cat: 'SLIDE 01 (PDF P.1) — COPERTINA',
     title: 'Master PMU Professional',
-    desc: 'Copertina ufficiale del percorso: dermopigmentazione professionale, Friduchas Academy.',
+    desc: 'Copertina ufficiale dal manuale PDF (Pag. 1): PMU From Foundation to Excellence — Master PMU Professional.',
     thumb: 'img/ai_cover_model.jpg',
     refCrop: 'ref_crops/ref_slide_01.png',
     render: () => `<div class="w-full h-full bg-[#faf7f2] relative flex p-10 md:p-14 select-none overflow-hidden text-[#171412]">
             <div class="w-[54%] h-full flex flex-col justify-between pr-6 z-20">
-              <div class="flex justify-between items-center">
+              <div class="flex justify-between items-center gap-4">
+                <p class="header-meta">PMU FROM FOUNDATION TO EXCELLENCE</p>
                 <p class="header-meta">FRIDUCHAS ACADEMY</p>
-                <p class="header-meta">EDIZIONE 2026</p>
               </div>
 
               <div class="my-auto py-2">
@@ -20,41 +20,106 @@ window.slideDefinitions = [
                   <path d="M20,12.2 C33,9.2 46,6.0 56.2,5.3 C58.3,5.2 58.8,6.8 56.8,7.9 C47.5,11.0 34,12.8 22,13.4 C19.5,13.5 18.6,12.6 20,12.2 Z" fill="#c93678" opacity="0.72"></path>
                 </svg>
 
-                <h1 class="serif-title text-[#171412] mb-5 pb-1 leading-[0.94] tracking-tight" style="font-size: clamp(40px, 5.2cqw, 96px);">
+                <h1 class="serif-title text-[#171412] mb-4 pb-1 leading-[0.94] tracking-tight" style="font-size: clamp(40px, 5.1cqw, 94px);">
                   Master PMU<br><span class="pink-italic">Professional</span>
                 </h1>
-                <p class="text-sm md:text-base text-[#292524] max-w-md leading-[1.5]">
-                  Dermopigmentazione professionale.<br>Manuale teorico e visivo.
+                <p class="text-sm md:text-base text-[#292524] max-w-md leading-[1.5] mb-5">
+                  Manuale teorico di dermopigmentazione professionale.
                 </p>
+
+                <div class="border-l-2 border-[#d8318a] pl-4 max-w-md space-y-1.5">
+                  <p class="text-xs md:text-sm text-[#292524] leading-[1.5]">
+                    Quasi tutti i corsi insegnano <strong class="text-[#171412]">come fare un PMU</strong>.<br>
+                    Pochissimi insegnano <strong class="text-[#171412]">come vivere di PMU</strong>.
+                  </p>
+                  <p class="header-meta text-[#d8318a] tracking-[0.14em] pt-0.5">ECCO PERCHÉ HO CREATO QUESTO CORSO.</p>
+                </div>
               </div>
 
               <div class="flex items-center space-x-4">
                 <div class="w-10 h-[2px] bg-[#d8318a]"></div>
-                <p class="header-meta text-[#78716c]">MILANO / ROMA</p>
+                <p class="header-meta text-[#78716c]">FRIDUCHAS ACADEMY &bull; PAGINA 1</p>
               </div>
             </div>
 
             <div class="absolute right-0 top-0 bottom-0 w-[55%] bg-[#f5c8da] z-0 pointer-events-none cut-slide1-pink"></div>
             <div class="absolute right-0 top-0 bottom-0 w-[52%] overflow-hidden z-10 pointer-events-none cut-slide1-photo">
               <img src="img/ai_cover_model.jpg" class="w-full h-full object-cover" style="object-position: 50% 22%; filter: brightness(1.02) contrast(1.02) saturate(0.96);" alt="Ritratto beauty Master PMU">
-              <div class="absolute bottom-6 right-8 text-right">
-                <p class="header-meta text-[#57534e]/80 text-[9px]">© 2026 FRIDUCHAS ACADEMY</p>
-              </div>
             </div>
           </div>`
   },
 
   {
-    num: '0A',
-    cat: 'SLIDE 0A (REF) — MANIFESTO',
+    num: '02',
+    cat: 'SLIDE 02 (PDF P.2) — COPYRIGHT E DISCLAIMER',
+    title: 'Copyright e Disclaimer',
+    desc: 'Tutela editoriale del manuale (PDF Pag. 2): copyright, uso personale e finalità formativa.',
+    thumb: 'img/ai_texture_cream.jpg',
+    refCrop: 'ref_crops/ref_slide_02.png',
+    render: () => `<div class="w-full h-full bg-[#faf7f2] relative flex flex-col justify-between p-10 md:p-14 select-none overflow-hidden text-[#171412]">
+            <div class="flex justify-between items-center z-20">
+              <p class="header-meta">TUTELA EDITORIALE</p>
+              <p class="header-meta">FRIDUCHAS ACADEMY &nbsp;&nbsp; <strong class="text-[#1c1917] text-sm">02</strong></p>
+            </div>
+
+            <div class="flex w-full flex-grow items-center my-auto z-10">
+              <div class="w-[56%] pr-10 py-2">
+                <svg width="64" height="20" viewBox="0 0 64 20" class="mb-4 overflow-visible" aria-hidden="true">
+                  <path d="M2,15.5 C15,12.2 33,6.2 58,4.2 C61.2,4.0 62.2,6.2 59.5,8.2 C47,13.6 25,16.4 6,17.4 C2.5,17.6 0.6,16.2 2,15.5 Z" fill="#f48fb1" opacity="0.34" style="filter: blur(1.2px);"></path>
+                  <path d="M5,14.8 C19,11.6 37,6.0 56.5,4.6 C59.4,4.4 60.2,6.5 57.6,8.0 C45,12.6 26,15.0 9,16.0 C5.6,16.2 3.8,15.3 5,14.8 Z" fill="#e5639c" opacity="0.52"></path>
+                  <path d="M20,12.2 C33,9.2 46,6.0 56.2,5.3 C58.3,5.2 58.8,6.8 56.8,7.9 C47.5,11.0 34,12.8 22,13.4 C19.5,13.5 18.6,12.6 20,12.2 Z" fill="#c93678" opacity="0.72"></path>
+                </svg>
+                <h2 class="serif-title text-[#171412] mb-4 pb-1 leading-[0.96]" style="font-size: clamp(30px, 3.6cqw, 68px);">
+                  Copyright<br><span class="pink-italic">e Disclaimer</span>
+                </h2>
+                <p class="text-xs md:text-sm text-[#292524] leading-[1.55] max-w-md">
+                  Tutti i contenuti presenti in questo manuale sono protetti da copyright e riservati esclusivamente al percorso formativo Friduchas Academy.
+                </p>
+              </div>
+
+              <div class="w-[44%] flex flex-col space-y-5 pl-8 border-l border-[#e7ded6]">
+                <div class="flex items-start gap-4">
+                  <span class="serif-title text-3xl leading-none text-[#d8318a] w-9 flex-shrink-0">01</span>
+                  <div>
+                    <h4 class="text-[12px] font-bold uppercase tracking-wider text-[#1c1917]">Copyright</h4>
+                    <p class="text-xs text-[#57534e] leading-snug mt-1">«Tutti i contenuti presenti in questo manuale sono protetti da copyright.»</p>
+                  </div>
+                </div>
+                <div class="flex items-start gap-4 border-t border-[#e7ded6] pt-4">
+                  <span class="serif-title text-3xl leading-none text-[#d8318a] w-9 flex-shrink-0">02</span>
+                  <div>
+                    <h4 class="text-[12px] font-bold uppercase tracking-wider text-[#1c1917]">Uso personale</h4>
+                    <p class="text-xs text-[#57534e] leading-snug mt-1">Divieto assoluto di distribuzione, diffusione o copia, anche parziale.</p>
+                  </div>
+                </div>
+                <div class="flex items-start gap-4 border-t border-[#e7ded6] pt-4">
+                  <span class="serif-title text-3xl leading-none text-[#d8318a] w-9 flex-shrink-0">03</span>
+                  <div>
+                    <h4 class="text-[12px] font-bold uppercase tracking-wider text-[#1c1917]">Disclaimer</h4>
+                    <p class="text-xs text-[#57534e] leading-snug mt-1">Materiale a scopo formativo professionale per il percorso Master PMU.</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="flex items-center space-x-3 z-20">
+              <div class="w-10 h-[2px] bg-[#d8318a]"></div>
+              <p class="header-meta text-[#78716c]">PROPRIETÀ INTELLETTUALE &bull; USO RISERVATO</p>
+            </div>
+          </div>`
+  },
+
+  {
+    num: '03',
+    cat: 'SLIDE 03 — MANIFESTO',
     title: 'Il manifesto di Giulia',
     desc: 'La filosofia del corso: formare professioniste consapevoli, non semplici esecutrici.',
     thumb: 'img/sample_model_profile.jpg',
     refCrop: 'ref_crops/ref_slide_05.png',
     render: () => `<div class="w-full h-full relative select-none overflow-hidden flex flex-col justify-between p-10 md:p-14" style="background-color: #F1B5CB;">
             <div class="flex justify-between items-center z-20">
-              <p class="header-meta text-[#171412]/75">LA FILOSOFIA DEL CORSO</p>
-              <p class="header-meta text-[#171412]/75">FRIDUCHAS ACADEMY</p>
+              <p class="header-meta text-[#171412]/75">LETTERA DI BENVENUTO &bull; BENVENUTA NELLA ACADEMY</p>
+              <p class="header-meta text-[#171412]/75">FRIDUCHAS ACADEMY &nbsp;&nbsp; <strong class="text-[#171412] text-sm">03</strong></p>
             </div>
 
             <div class="flex w-full flex-grow items-center z-20">
@@ -91,16 +156,69 @@ window.slideDefinitions = [
   },
 
   {
-    num: '0B',
-    cat: 'SLIDE 0B (REF) — IL PERCORSO',
+    num: '04',
+    cat: 'SLIDE 04 — RESPONSABILITÀ DEL RUOLO',
+    title: 'Saper dire di no',
+    desc: 'Il dovere etico della dermopigmentista: analisi, progetto e tutela del volto.',
+    thumb: 'img/slide05_macro_model.jpg',
+    refCrop: 'ref_crops/ref_slide_05.png',
+    render: () => `<div class="w-full h-full relative select-none overflow-hidden flex flex-col justify-between p-10 md:p-14" style="background-color: #F1B5CB;">
+            <div class="flex justify-between items-center z-20">
+              <p class="header-meta text-[#171412]/75">RESPONSABILITÀ DEL RUOLO</p>
+              <p class="header-meta text-[#171412]/75">FRIDUCHAS ACADEMY &nbsp;&nbsp; <strong class="text-[#171412] text-sm">04</strong></p>
+            </div>
+
+            <div class="flex w-full flex-grow flex-col justify-center z-10 py-2">
+              <svg width="64" height="20" viewBox="0 0 64 20" class="mb-4 overflow-visible" aria-hidden="true">
+                  <path d="M2,15.5 C15,12.2 33,6.2 58,4.2 C61.2,4.0 62.2,6.2 59.5,8.2 C47,13.6 25,16.4 6,17.4 C2.5,17.6 0.6,16.2 2,15.5 Z" fill="#f48fb1" opacity="0.34" style="filter: blur(1.2px);"></path>
+                  <path d="M5,14.8 C19,11.6 37,6.0 56.5,4.6 C59.4,4.4 60.2,6.5 57.6,8.0 C45,12.6 26,15.0 9,16.0 C5.6,16.2 3.8,15.3 5,14.8 Z" fill="#e5639c" opacity="0.52"></path>
+                  <path d="M20,12.2 C33,9.2 46,6.0 56.2,5.3 C58.3,5.2 58.8,6.8 56.8,7.9 C47.5,11.0 34,12.8 22,13.4 C19.5,13.5 18.6,12.6 20,12.2 Z" fill="#c93678" opacity="0.72"></path>
+                </svg>
+
+              <h2 class="serif-title text-[#171412] leading-[0.94] pb-1" style="font-size: clamp(44px, 6.2cqw, 118px);">
+                Saper dire<br><span class="pink-italic">di no.</span>
+              </h2>
+              <p class="text-sm md:text-base text-[#3f2a2e] max-w-xl leading-[1.6] mt-5">
+                La dermopigmentista non esegue soltanto: analizza, progetta, tutela. Riconoscere un limite è parte del trattamento.
+              </p>
+
+              <div class="grid grid-cols-3 gap-6 mt-8 max-w-3xl">
+                <div>
+                  <span class="serif-title text-2xl text-[#a55572]">01</span>
+                  <p class="text-[11px] font-bold uppercase tracking-wider text-[#171412] mt-1">Analisi</p>
+                  <p class="text-[11px] text-[#3f2a2e] leading-snug">Anamnesi, pelle, fototipo e aspettativa.</p>
+                </div>
+                <div>
+                  <span class="serif-title text-2xl text-[#a55572]">02</span>
+                  <p class="text-[11px] font-bold uppercase tracking-wider text-[#171412] mt-1">Progetto</p>
+                  <p class="text-[11px] text-[#3f2a2e] leading-snug">Disegno, proporzioni e consenso.</p>
+                </div>
+                <div>
+                  <span class="serif-title text-2xl text-[#a55572]">03</span>
+                  <p class="text-[11px] font-bold uppercase tracking-wider text-[#171412] mt-1">Tutela</p>
+                  <p class="text-[11px] text-[#3f2a2e] leading-snug">Saper rinunciare quando il rischio supera il risultato.</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="flex items-center space-x-3 z-20">
+              <div class="w-10 h-[2px] bg-[#d8318a]"></div>
+              <p class="header-meta text-[#171412]/75">PRIMA DI OGNI TRATTAMENTO</p>
+            </div>
+          </div>`
+  },
+
+  {
+    num: '05',
+    cat: 'SLIDE 05 — IL PERCORSO',
     title: 'Il percorso in cinque moduli',
     desc: 'Indice generale del Master: Foundation, Brows, Lips, Eyes e Business.',
     thumb: 'img/ai_texture_cream.jpg',
     refCrop: 'ref_crops/ref_slide_02.png',
     render: () => `<div class="w-full h-full bg-[#faf7f2] relative flex flex-col justify-between p-10 md:p-14 select-none overflow-hidden text-[#171412]">
             <div class="flex justify-between items-center z-20">
-              <p class="header-meta">IL PERCORSO FORMATIVO</p>
-              <p class="header-meta">FRIDUCHAS ACADEMY</p>
+              <p class="header-meta">INDICE GENERALE</p>
+              <p class="header-meta">FRIDUCHAS ACADEMY &nbsp;&nbsp; <strong class="text-[#171412] text-sm">05</strong></p>
             </div>
 
             <div class="flex w-full flex-grow items-stretch my-auto z-10">
@@ -165,15 +283,15 @@ window.slideDefinitions = [
   },
 
   {
-    num: '0C',
-    cat: 'SLIDE 0C (REF) — APERTURA MODULO 1',
+    num: '06',
+    cat: 'SLIDE 06 — APERTURA MODULO 1',
     title: 'Modulo 1: Foundation',
     desc: 'Apertura del primo modulo: anatomia, colorimetria, igiene e strumentazione.',
     thumb: 'img/sample_model_profile.jpg',
     refCrop: 'ref_crops/ref_slide_03.png',
     render: () => `<div class="w-full h-full bg-[#faf7f2] relative flex p-10 md:p-14 select-none overflow-hidden text-[#171412]">
             <div class="w-[54%] h-full flex flex-col justify-between pr-6 z-20">
-              <p class="header-meta">MODULO 1 &bull; FOUNDATION</p>
+              <div class="flex justify-between items-center"><p class="header-meta">MODULO 1 &bull; FOUNDATION</p><p class="header-meta"><strong class="text-[#1c1917] text-sm">06</strong></p></div>
 
               <div class="my-auto py-2">
                 <svg width="64" height="20" viewBox="0 0 64 20" class="mb-4 overflow-visible" aria-hidden="true">
@@ -195,7 +313,7 @@ window.slideDefinitions = [
                   <span class="text-[#a55572]">&bull;</span>
                   <span>1.3 Colorimetria</span>
                   <span class="text-[#a55572]">&bull;</span>
-                  <span>1.4 Igiene e sicurezza</span>
+                  <span>1.4 Sicurezza e igiene</span>
                   <span class="text-[#a55572]">&bull;</span>
                   <span>1.5 Strumentazione</span>
                 </div>
@@ -211,7 +329,7 @@ window.slideDefinitions = [
                  style="-webkit-mask-image: linear-gradient(to right, transparent 0%, rgba(0,0,0,0.35) 10%, #000 28%); mask-image: linear-gradient(to right, transparent 0%, rgba(0,0,0,0.35) 10%, #000 28%);">
               <img src="img/sample_model_profile.jpg" class="w-full h-full object-cover object-right" alt="Ritratto editoriale per apertura Modulo 1 Foundation">
               <div class="absolute right-8 bottom-6 text-right">
-                <p class="serif-title leading-none" style="font-size: clamp(44px, 6.5cqw, 112px); color: #d8318a; opacity: 0.92;">01</p>
+                <p class="serif-title leading-none" style="font-size: clamp(44px, 6.5cqw, 112px); color: #d8318a; opacity: 0.92;">M1</p>
                 <p class="header-meta text-[#171412] mt-1">FOUNDATION</p>
               </div>
             </div>
@@ -219,8 +337,8 @@ window.slideDefinitions = [
   },
 
   {
-    num: '0D',
-    cat: 'SLIDE 0D (REF) — COS\'È IL PMU',
+    num: '07',
+    cat: 'SLIDE 07 — COS\'È IL PMU',
     title: 'Cos\'è il trucco semipermanente',
     desc: 'Definizione scientifica del PMU: pigmento nel derma papillare, finalità correttiva e progettuale.',
     thumb: 'img/slide03_clean_model.jpg',
@@ -229,7 +347,7 @@ window.slideDefinitions = [
             <div class="w-[54%] h-full flex flex-col justify-between p-10 md:p-14 z-20">
               <div class="flex justify-between items-center">
                 <p class="header-meta">DEFINIZIONE CLINICA</p>
-                <p class="header-meta"><strong class="text-[#1c1917] text-sm">0D</strong></p>
+                <p class="header-meta"><strong class="text-[#1c1917] text-sm">07</strong></p>
               </div>
 
               <div class="my-auto py-2">
@@ -278,8 +396,8 @@ window.slideDefinitions = [
   },
 
   {
-    num: '0E',
-    cat: 'SLIDE 0E (REF) — PMU E TATUAGGIO',
+    num: '08',
+    cat: 'SLIDE 08 — PMU E TATUAGGIO',
     title: 'PMU e tatuaggio',
     desc: 'Stesso principio meccanico, obiettivi e profondità differenti: derma papillare contro derma reticolare.',
     thumb: 'img/anatomy_skin_3d_cube.png',
@@ -287,7 +405,7 @@ window.slideDefinitions = [
     render: () => `<div class="w-full h-full bg-[#faf7f2] relative flex flex-col justify-between p-10 md:p-14 select-none overflow-hidden text-[#171412]">
             <div class="flex justify-between items-center z-20">
               <p class="header-meta">CONFRONTO TECNICO</p>
-              <p class="header-meta">MODULO 1 &nbsp;|&nbsp; FOUNDATION &nbsp;&nbsp; <strong class="text-[#1c1917] text-sm">0E</strong></p>
+              <p class="header-meta">MODULO 1 &nbsp;|&nbsp; FOUNDATION &nbsp;&nbsp; <strong class="text-[#1c1917] text-sm">08</strong></p>
             </div>
 
             <div class="flex w-full flex-grow items-center my-auto z-10">
@@ -330,61 +448,8 @@ window.slideDefinitions = [
   },
 
   {
-    num: '0F',
-    cat: 'SLIDE 0F (REF) — ETICA E RESPONSABILITÀ',
-    title: 'Saper dire di no',
-    desc: 'Il dovere etico della dermopigmentista: analisi, progetto e tutela del volto.',
-    thumb: 'img/slide05_macro_model.jpg',
-    refCrop: 'ref_crops/ref_slide_05.png',
-    render: () => `<div class="w-full h-full relative select-none overflow-hidden flex flex-col justify-between p-10 md:p-14" style="background-color: #F1B5CB;">
-            <div class="flex justify-between items-center z-20">
-              <p class="header-meta text-[#171412]/75">ETICA E RESPONSABILITÀ</p>
-              <p class="header-meta text-[#171412]/75">FRIDUCHAS ACADEMY</p>
-            </div>
-
-            <div class="flex w-full flex-grow flex-col justify-center z-10 py-2">
-              <svg width="64" height="20" viewBox="0 0 64 20" class="mb-4 overflow-visible" aria-hidden="true">
-                  <path d="M2,15.5 C15,12.2 33,6.2 58,4.2 C61.2,4.0 62.2,6.2 59.5,8.2 C47,13.6 25,16.4 6,17.4 C2.5,17.6 0.6,16.2 2,15.5 Z" fill="#f48fb1" opacity="0.34" style="filter: blur(1.2px);"></path>
-                  <path d="M5,14.8 C19,11.6 37,6.0 56.5,4.6 C59.4,4.4 60.2,6.5 57.6,8.0 C45,12.6 26,15.0 9,16.0 C5.6,16.2 3.8,15.3 5,14.8 Z" fill="#e5639c" opacity="0.52"></path>
-                  <path d="M20,12.2 C33,9.2 46,6.0 56.2,5.3 C58.3,5.2 58.8,6.8 56.8,7.9 C47.5,11.0 34,12.8 22,13.4 C19.5,13.5 18.6,12.6 20,12.2 Z" fill="#c93678" opacity="0.72"></path>
-                </svg>
-
-              <h2 class="serif-title text-[#171412] leading-[0.94] pb-1" style="font-size: clamp(44px, 6.2cqw, 118px);">
-                Saper dire<br><span class="pink-italic">di no.</span>
-              </h2>
-              <p class="text-sm md:text-base text-[#3f2a2e] max-w-xl leading-[1.6] mt-5">
-                La dermopigmentista non esegue soltanto: analizza, progetta, tutela. Riconoscere un limite è parte del trattamento.
-              </p>
-
-              <div class="grid grid-cols-3 gap-6 mt-8 max-w-3xl">
-                <div>
-                  <span class="serif-title text-2xl text-[#a55572]">01</span>
-                  <p class="text-[11px] font-bold uppercase tracking-wider text-[#171412] mt-1">Analisi</p>
-                  <p class="text-[11px] text-[#3f2a2e] leading-snug">Anamnesi, pelle, fototipo e aspettativa.</p>
-                </div>
-                <div>
-                  <span class="serif-title text-2xl text-[#a55572]">02</span>
-                  <p class="text-[11px] font-bold uppercase tracking-wider text-[#171412] mt-1">Progetto</p>
-                  <p class="text-[11px] text-[#3f2a2e] leading-snug">Disegno, proporzioni e consenso.</p>
-                </div>
-                <div>
-                  <span class="serif-title text-2xl text-[#a55572]">03</span>
-                  <p class="text-[11px] font-bold uppercase tracking-wider text-[#171412] mt-1">Tutela</p>
-                  <p class="text-[11px] text-[#3f2a2e] leading-snug">Saper rinunciare quando il rischio supera il risultato.</p>
-                </div>
-              </div>
-            </div>
-
-            <div class="flex items-center space-x-3 z-20">
-              <div class="w-10 h-[2px] bg-[#d8318a]"></div>
-              <p class="header-meta text-[#171412]/75">PRIMA DI OGNI TRATTAMENTO</p>
-            </div>
-          </div>`
-  },
-
-  {
-    num: '01',
-    cat: 'SLIDE 01 (REF 1) — APERTURA',
+    num: '09',
+    cat: 'SLIDE 09 (REF 1 CANVA) — APERTURA',
     title: 'Anatomia della pelle',
     desc: 'Cormorant Garamond con corsivo magenta su «pelle», pennellata soft rose e livello modella 3D.',
     thumb: 'ref_crops/ref_slide_01.png',
@@ -427,9 +492,10 @@ window.slideDefinitions = [
             </div>
           </div>`
   },
+
   {
-    num: '02',
-    cat: 'SLIDE 02 (REF 2) — AGENDA',
+    num: '10',
+    cat: 'SLIDE 10 (REF 2 CANVA) — AGENDA',
     title: 'Cosa vedremo in questo capitolo',
     desc: 'Lista numerata con sfumatura fucsia editoriale e texture crema cosmetica a taglio obliquo.',
     thumb: 'ref_crops/ref_slide_02.png',
@@ -437,7 +503,7 @@ window.slideDefinitions = [
     render: () => `<div class="w-full h-full bg-[#faf7f2] relative flex flex-col justify-between p-10 md:p-14 select-none overflow-hidden text-[#171412]">
             <div class="flex justify-between items-center z-20">
               <p class="header-meta">ANATOMIA DELLA PELLE</p>
-              <p class="header-meta">MODULO 1 &nbsp;|&nbsp; FOUNDATION &nbsp;&nbsp; <strong class="text-[#1c1917] text-sm">02</strong></p>
+              <p class="header-meta">MODULO 1 &nbsp;|&nbsp; FOUNDATION &nbsp;&nbsp; <strong class="text-[#1c1917] text-sm">10</strong></p>
             </div>
 
             <div class="flex w-full flex-grow items-stretch my-auto z-10">
@@ -484,9 +550,10 @@ window.slideDefinitions = [
             </div>
           </div>`
   },
+
   {
-    num: '03',
-    cat: 'SLIDE 03 (REF 3) — ORGANO COMPLESSO',
+    num: '11',
+    cat: 'SLIDE 11 (REF 3 CANVA) — ORGANO COMPLESSO',
     title: 'La pelle: un organo complesso',
     desc: 'Composizione asimmetrica con 4 icone scientifiche in badge fucsia e ritaglio diagonale della modella.',
     thumb: 'ref_crops/ref_slide_03.png',
@@ -544,9 +611,10 @@ window.slideDefinitions = [
             </div>
           </div>`
   },
+
   {
-    num: '04',
-    cat: 'SLIDE 04 (REF 4) — ANATOMIA 3D',
+    num: '12',
+    cat: 'SLIDE 12 (REF 4 CANVA) — ANATOMIA 3D',
     title: 'Gli strati della pelle',
     desc: 'Illustrazione 3D medica del blocco cutaneo perfettamente proporzionata, senza sbordature, con staffe rosa allineate.',
     thumb: 'ref_crops/ref_slide_04.png',
@@ -555,7 +623,7 @@ window.slideDefinitions = [
             <!-- Header matching reference -->
             <div class="flex justify-between items-center z-20">
               <p class="header-meta">ANATOMIA DELLA PELLE</p>
-              <p class="header-meta">MODULO 1 &nbsp;|&nbsp; FOUNDATION &nbsp;&nbsp; <strong class="text-[#1c1917] text-sm">04</strong></p>
+              <p class="header-meta">MODULO 1 &nbsp;|&nbsp; FOUNDATION &nbsp;&nbsp; <strong class="text-[#1c1917] text-sm">12</strong></p>
             </div>
 
             <!-- Main Content Area: Zero Overflow, perfectly proportioned -->
@@ -654,9 +722,10 @@ window.slideDefinitions = [
             </div>
           </div>`
   },
+
   {
-    num: '05',
-    cat: 'SLIDE 05 (REF 5) — STATEMENT BLUSH',
+    num: '13',
+    cat: 'SLIDE 13 (REF 5 CANVA) — STATEMENT BLUSH',
     title: '«La pelle non è solo ciò che vediamo, ma tutto ciò che fa per noi.»',
     desc: 'Fondo rosa blush (#F1B5CB), testo editoriale gigante con accento antique rose (#a55572) e macro originale della modella.',
     thumb: 'ref_crops/ref_slide_05.png',
@@ -664,7 +733,7 @@ window.slideDefinitions = [
     render: () => `<div class="w-full h-full relative flex p-0 select-none overflow-hidden text-[#0b090a]" style="background-color: #F1B5CB;">
             <!-- Top Right Slide Number matching reference -->
             <div class="absolute top-7 right-10 text-xs md:text-sm font-bold tracking-wider text-[#3d2b27] z-30">
-              05
+              13
             </div>
 
             <div class="flex w-full h-full items-stretch">
@@ -686,7 +755,7 @@ window.slideDefinitions = [
                 <div class="flex items-center space-x-3 mt-4">
                   <div style="width: 44px; height: 2px; background: #a55572;"></div>
                   <p class="header-meta text-[#3d2b27] text-[10px] md:text-[11px] tracking-[0.22em] font-semibold uppercase">
-                    PADOVANI PER DELLA PELLE
+                    ANATOMIA DELLA PELLE
                   </p>
                 </div>
               </div>
@@ -701,9 +770,10 @@ window.slideDefinitions = [
             </div>
           </div>`
   },
+
   {
-    num: '06',
-    cat: 'SLIDE 06 (REF 6) — CELLULE PRINCIPALI',
+    num: '14',
+    cat: 'SLIDE 14 (REF 6 CANVA) — CELLULE PRINCIPALI',
     title: 'Le cellule principali',
     desc: '4 micrografie reali ad alta risoluzione con cornici circolari rosa (#f48fb1) e tipografia Cormorant.',
     thumb: 'ref_crops/ref_slide_06.png',
@@ -719,7 +789,7 @@ window.slideDefinitions = [
                   Le cellule di tipo diverso, ognuna con un ruolo specifico che garantisce il corretto funzionamento della pelle.
                 </p>
               </div>
-              <p class="header-meta">MODULO 1 &nbsp;|&nbsp; FOUNDATION &nbsp;&nbsp; <strong class="text-[#1c1917] text-sm">06</strong></p>
+              <p class="header-meta">MODULO 1 &nbsp;|&nbsp; FOUNDATION &nbsp;&nbsp; <strong class="text-[#1c1917] text-sm">14</strong></p>
             </div>
 
             <!-- 4 Microscope Circles: High-Res Real Cutouts from Reference Image -->
@@ -770,9 +840,10 @@ window.slideDefinitions = [
             </div>
           </div>`
   },
+
   {
-    num: '07',
-    cat: 'SLIDE 07 (REF 7) — ANNESSI CUTANEI',
+    num: '15',
+    cat: 'SLIDE 15 (REF 7 CANVA) — ANNESSI CUTANEI',
     title: 'Gli annessi cutanei',
     desc: '4 elementi con icone SVG e macro occhio ad alta risoluzione originale Canva con taglio diagonale.',
     thumb: 'ref_crops/ref_slide_07.png',
@@ -783,7 +854,7 @@ window.slideDefinitions = [
 
             <div class="flex justify-between items-center z-20">
               <p class="header-meta">ANATOMIA DELLA PELLE</p>
-              <p class="header-meta">MODULO 1 &nbsp;|&nbsp; FOUNDATION &nbsp;&nbsp; <strong class="text-[#1c1917] text-sm">07</strong></p>
+              <p class="header-meta">MODULO 1 &nbsp;|&nbsp; FOUNDATION &nbsp;&nbsp; <strong class="text-[#1c1917] text-sm">15</strong></p>
             </div>
 
             <div class="flex w-full flex-grow items-center my-auto z-10">
@@ -846,9 +917,10 @@ window.slideDefinitions = [
             </div>
           </div>`
   },
+
   {
-    num: '08',
-    cat: 'SLIDE 08 (REF 8) — LE FUNZIONI DELLA PELLE',
+    num: '16',
+    cat: 'SLIDE 16 (REF 8 CANVA) — LE FUNZIONI DELLA PELLE',
     title: 'Le funzioni della pelle',
     desc: 'Diagramma a 4 petali concentrici di Venn in trasparenza rosa con citazione in corsivo magenta.',
     thumb: 'ref_crops/ref_slide_08.png',
@@ -856,7 +928,7 @@ window.slideDefinitions = [
     render: () => `<div class="w-full h-full bg-[#faf7f2] relative flex flex-col justify-between p-10 md:p-14 select-none overflow-hidden text-[#171412]">
             <div class="flex justify-between items-center z-20">
               <p class="header-meta">ANATOMIA DELLA PELLE</p>
-              <p class="header-meta">MODULO 1 &nbsp;|&nbsp; FOUNDATION &nbsp;&nbsp; <strong class="text-[#1c1917] text-sm">08</strong></p>
+              <p class="header-meta">MODULO 1 &nbsp;|&nbsp; FOUNDATION &nbsp;&nbsp; <strong class="text-[#1c1917] text-sm">16</strong></p>
             </div>
 
             <div class="flex w-full flex-grow items-center justify-between gap-10 my-auto z-10">
@@ -889,9 +961,10 @@ window.slideDefinitions = [
             </div>
           </div>`
   },
+
   {
-    num: '09',
-    cat: 'SLIDE 09 (REF 9) — STATEMENT OBSIDIAN (1:1 CORRETTA)',
+    num: '17',
+    cat: 'SLIDE 17 (REF 9 CANVA) — STATEMENT OBSIDIAN (1:1 CORRETTA)',
     title: '«La pelle è il nostro primo contatto con il mondo.»',
     desc: 'Sfondo nero puro con modella a tutto schermo fino al bordo destro, testo grande editoriale senza toccare il viso.',
     thumb: 'ref_crops/ref_slide_09.png',
@@ -907,8 +980,8 @@ window.slideDefinitions = [
 
             <!-- Top Header matching reference e4341e30 -->
             <div class="flex justify-between items-center z-20 w-full px-1">
-              <p class="header-meta text-[#a89f97] text-[1.1cqw] tracking-[0.20em]">CONSULTA EDITORIALE PELLE</p>
-              <p class="header-meta text-white font-bold text-[1.2cqw] tracking-wider">03</p>
+              <p class="header-meta text-[#a89f97] text-[1.1cqw] tracking-[0.20em]">FRIDUCHAS ACADEMY</p>
+              <p class="header-meta text-white font-bold text-[1.2cqw] tracking-wider">17</p>
             </div>
 
             <!-- Main Title Area: Calibrated Grand Editorial -->
@@ -925,15 +998,15 @@ window.slideDefinitions = [
             <!-- Bottom Accent Bar and Category matching reference -->
             <div class="flex flex-col space-y-[0.6cqw] z-20 pl-1">
               <div style="width: 3.5cqw; height: 2px; background: #a55572;"></div>
-              <p class="header-meta text-[#a89f97] text-[1.0cqw] tracking-[0.22em] uppercase">ANALISOLA DELLA PELLE</p>
+              <p class="header-meta text-[#a89f97] text-[1.0cqw] tracking-[0.22em] uppercase">ANATOMIA DELLA PELLE</p>
             </div>
           </div>
         `
   },
 
   {
-    num: '10',
-    cat: 'SLIDE 10 (REF) — PROFONDITÀ CLINICA',
+    num: '18',
+    cat: 'SLIDE 18 — PROFONDITÀ CLINICA',
     title: 'La profondità ideale del pigmento',
     desc: 'Target biologico nel derma papillare (0.08–0.15 mm). Confronto clinico tra impianto epidermico, target PMU e derma profondo.',
     thumb: 'img/anatomy_skin_3d_cube.png',
@@ -941,7 +1014,7 @@ window.slideDefinitions = [
     render: () => `<div class="w-full h-full bg-[#faf7f2] relative flex flex-col justify-between p-10 md:p-14 select-none overflow-hidden text-[#171412]">
             <div class="flex justify-between items-center z-20">
               <p class="header-meta">ANATOMIA DELLA PELLE</p>
-              <p class="header-meta">MODULO 1 &nbsp;|&nbsp; FOUNDATION &nbsp;&nbsp; <strong class="text-[#1c1917] text-sm">10</strong></p>
+              <p class="header-meta">MODULO 1 &nbsp;|&nbsp; FOUNDATION &nbsp;&nbsp; <strong class="text-[#1c1917] text-sm">18</strong></p>
             </div>
 
             <div class="flex w-full flex-grow items-stretch my-auto z-10">
@@ -1002,8 +1075,8 @@ window.slideDefinitions = [
   },
 
   {
-    num: '11',
-    cat: 'SLIDE 11 (REF) — CICLO DI GUARIGIONE',
+    num: '19',
+    cat: 'SLIDE 19 — CICLO DI GUARIGIONE',
     title: 'Il ciclo di guarigione della pelle',
     desc: '4 dischi temporali con cornice rosa (#f48fb1): Ossidazione, Desquamazione, Ghost Phase e Stabilizzazione a 28 giorni.',
     thumb: 'img/diagram_healing_cycle.png',
@@ -1021,7 +1094,7 @@ window.slideDefinitions = [
               </div>
               <div class="flex flex-col items-end">
                 <p class="header-meta">FISIOLOGIA DELLA PELLE</p>
-                <p class="header-meta">MODULO 1 &nbsp;|&nbsp; FOUNDATION &nbsp;&nbsp; <strong class="text-[#1c1917] text-sm">11</strong></p>
+                <p class="header-meta">MODULO 1 &nbsp;|&nbsp; FOUNDATION &nbsp;&nbsp; <strong class="text-[#1c1917] text-sm">19</strong></p>
               </div>
             </div>
 
@@ -1077,8 +1150,77 @@ window.slideDefinitions = [
   },
 
   {
-    num: '12',
-    cat: 'SLIDE 12 (REF) — FITZPATRICK SCALE',
+    num: '20',
+    cat: 'SLIDE 20 — TIPOLOGIE CUTANEE',
+    title: 'Tipologie cutanee e tecnica',
+    desc: '4 colonne editoriali pulite con numeri Playfair Display e raccomandazione tecnica d\'elezione.',
+    thumb: 'img/texture_swatch.jpg',
+    refCrop: 'ref_crops/ref_slide_02.png',
+    render: () => `<div class="w-full h-full bg-[#faf7f2] relative flex flex-col justify-between p-10 md:p-14 select-none overflow-hidden text-[#171412]">
+            <div class="flex justify-between items-center z-20">
+              <p class="header-meta">DIAGNOSI CLINICA</p>
+              <p class="header-meta">MODULO 1 &nbsp;|&nbsp; FOUNDATION &nbsp;&nbsp; <strong class="text-[#1c1917] text-sm">20</strong></p>
+            </div>
+
+            <div class="flex w-full flex-grow items-stretch my-auto z-10">
+              <!-- Left Column: 56% -->
+              <div class="w-[56%] flex flex-col justify-center pr-6 my-auto py-2">
+                <h2 class="serif-title text-4xl md:text-5xl lg:text-[4.2rem] text-[#171412] mb-5 leading-[0.96]">
+                  Tipologia di pelle<br><span class="pink-italic">e tecnica d'elezione</span>
+                </h2>
+
+                <!-- 4 Rows with Large Editorial Numerals (As in Slide 02) -->
+                <div class="flex flex-col space-y-3.5">
+                  <div class="flex items-start space-x-4">
+                    <span class="text-xl md:text-2xl font-semibold text-[#c0568f] min-w-[32px]">01</span>
+                    <div>
+                      <h4 class="text-sm font-bold text-[#1c1917]">Pelle Normale / Mista</h4>
+                      <p class="text-xs text-[#57534e]">Ideale per ogni tecnica: pelo a pelo (Hair Stroke), Powder e Combo.</p>
+                    </div>
+                  </div>
+
+                  <div class="flex items-start space-x-4">
+                    <span class="text-xl md:text-2xl font-semibold text-[#c0568f] min-w-[32px]">02</span>
+                    <div>
+                      <h4 class="text-sm font-bold text-[#1c1917]">Pelle Grassa con Pori Dilatati</h4>
+                      <p class="text-xs text-[#57534e]">Il sebo allarga il pelo: <strong>scelta d'elezione Powder Brows (Pixel)</strong>.</p>
+                    </div>
+                  </div>
+
+                  <div class="flex items-start space-x-4">
+                    <span class="text-xl md:text-2xl font-semibold text-[#c0568f] min-w-[32px]">03</span>
+                    <div>
+                      <h4 class="text-sm font-bold text-[#1c1917]">Pelle Sottile e Sensibile</h4>
+                      <p class="text-xs text-[#57534e]">Capillari reattivi: richiede aghi nano 0.25 mm e pressione piuma.</p>
+                    </div>
+                  </div>
+
+                  <div class="flex items-start space-x-4">
+                    <span class="text-xl md:text-2xl font-semibold text-[#c0568f] min-w-[32px]">04</span>
+                    <div>
+                      <h4 class="text-sm font-bold text-[#1c1917]">Pelle Matura e Atrofica</h4>
+                      <p class="text-xs text-[#57534e]">Minore elasticità: vietati passaggi ripetuti; optare per sfumatura soft.</p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Right Column (44%) Swatch Cutout -->
+              <div class="w-[44%] h-full relative overflow-hidden cut-slide2-swatch shadow-inner">
+                <img src="img/texture_swatch.jpg" class="w-full h-full object-cover object-center scale-105" alt="Texture pelle e siero">
+              </div>
+            </div>
+
+            <div class="flex items-center space-x-3 z-20">
+              <div class="w-10 h-[2px] bg-[#d8318a]"></div>
+              <p class="header-meta text-[#78716c]">DIAGNOSI CLINICA</p>
+            </div>
+          </div>`
+  },
+
+  {
+    num: '21',
+    cat: 'SLIDE 21 — FITZPATRICK SCALE',
     title: 'I fototipi di Fitzpatrick',
     desc: 'Classificazione dermatologica della melanina (I–VI) con modella beauty e campioni colore incarnato.',
     thumb: 'img/ai_cover_model.jpg',
@@ -1086,7 +1228,7 @@ window.slideDefinitions = [
     render: () => `<div class="w-full h-full bg-[#faf7f2] relative flex flex-col justify-between p-10 md:p-14 select-none overflow-hidden text-[#171412]">
             <div class="flex justify-between items-center z-20">
               <p class="header-meta">ANALISI DELLA PELLE</p>
-              <p class="header-meta">MODULO 1 &nbsp;|&nbsp; FOUNDATION &nbsp;&nbsp; <strong class="text-[#1c1917] text-sm">12</strong></p>
+              <p class="header-meta">MODULO 1 &nbsp;|&nbsp; FOUNDATION &nbsp;&nbsp; <strong class="text-[#1c1917] text-sm">21</strong></p>
             </div>
 
             <div class="flex w-full flex-grow items-stretch my-auto z-10">
@@ -1165,77 +1307,8 @@ window.slideDefinitions = [
   },
 
   {
-    num: '13',
-    cat: 'SLIDE 13 (REF) — TIPOLOGIE CUTANEE',
-    title: 'Tipologie cutanee e tecnica',
-    desc: '4 colonne editoriali pulite con numeri Playfair Display e raccomandazione tecnica d\'elezione.',
-    thumb: 'img/texture_swatch.jpg',
-    refCrop: 'ref_crops/ref_slide_02.png',
-    render: () => `<div class="w-full h-full bg-[#faf7f2] relative flex flex-col justify-between p-10 md:p-14 select-none overflow-hidden text-[#171412]">
-            <div class="flex justify-between items-center z-20">
-              <p class="header-meta">DIAGNOSI CLINICA</p>
-              <p class="header-meta">MODULO 1 &nbsp;|&nbsp; FOUNDATION &nbsp;&nbsp; <strong class="text-[#1c1917] text-sm">13</strong></p>
-            </div>
-
-            <div class="flex w-full flex-grow items-stretch my-auto z-10">
-              <!-- Left Column: 56% -->
-              <div class="w-[56%] flex flex-col justify-center pr-6 my-auto py-2">
-                <h2 class="serif-title text-4xl md:text-5xl lg:text-[4.2rem] text-[#171412] mb-5 leading-[0.96]">
-                  Tipologia di pelle<br><span class="pink-italic">e tecnica d'elezione</span>
-                </h2>
-
-                <!-- 4 Rows with Large Editorial Numerals (As in Slide 02) -->
-                <div class="flex flex-col space-y-3.5">
-                  <div class="flex items-start space-x-4">
-                    <span class="text-xl md:text-2xl font-semibold text-[#c0568f] min-w-[32px]">01</span>
-                    <div>
-                      <h4 class="text-sm font-bold text-[#1c1917]">Pelle Normale / Mista</h4>
-                      <p class="text-xs text-[#57534e]">Ideale per ogni tecnica: pelo a pelo (Hair Stroke), Powder e Combo.</p>
-                    </div>
-                  </div>
-
-                  <div class="flex items-start space-x-4">
-                    <span class="text-xl md:text-2xl font-semibold text-[#c0568f] min-w-[32px]">02</span>
-                    <div>
-                      <h4 class="text-sm font-bold text-[#1c1917]">Pelle Grassa con Pori Dilatati</h4>
-                      <p class="text-xs text-[#57534e]">Il sebo allarga il pelo: <strong>scelta d'elezione Powder Brows (Pixel)</strong>.</p>
-                    </div>
-                  </div>
-
-                  <div class="flex items-start space-x-4">
-                    <span class="text-xl md:text-2xl font-semibold text-[#c0568f] min-w-[32px]">03</span>
-                    <div>
-                      <h4 class="text-sm font-bold text-[#1c1917]">Pelle Sottile e Sensibile</h4>
-                      <p class="text-xs text-[#57534e]">Capillari reattivi: richiede aghi nano 0.25 mm e pressione piuma.</p>
-                    </div>
-                  </div>
-
-                  <div class="flex items-start space-x-4">
-                    <span class="text-xl md:text-2xl font-semibold text-[#c0568f] min-w-[32px]">04</span>
-                    <div>
-                      <h4 class="text-sm font-bold text-[#1c1917]">Pelle Matura e Atrofica</h4>
-                      <p class="text-xs text-[#57534e]">Minore elasticità: vietati passaggi ripetuti; optare per sfumatura soft.</p>
-                    </div>
-                  </div>
-                </div>
-              </div>
-
-              <!-- Right Column (44%) Swatch Cutout -->
-              <div class="w-[44%] h-full relative overflow-hidden cut-slide2-swatch shadow-inner">
-                <img src="img/texture_swatch.jpg" class="w-full h-full object-cover object-center scale-105" alt="Texture pelle e siero">
-              </div>
-            </div>
-
-            <div class="flex items-center space-x-3 z-20">
-              <div class="w-10 h-[2px] bg-[#d8318a]"></div>
-              <p class="header-meta text-[#78716c]">DIAGNOSI CLINICA</p>
-            </div>
-          </div>`
-  },
-
-  {
-    num: '14',
-    cat: 'SLIDE 14 (REF) — OPENER COLORIMETRIA',
+    num: '22',
+    cat: 'SLIDE 22 — OPENER COLORIMETRIA',
     title: 'Colorimetria e Pigmentologia',
     desc: 'Apertura ufficiale del Capitolo 1.3: la scienza chimica del colore applicata alla biologia cutanea.',
     thumb: 'img/cover_model.jpg',
@@ -1281,8 +1354,8 @@ window.slideDefinitions = [
   },
 
   {
-    num: '15',
-    cat: 'SLIDE 15 (REF) — CERCHIO DI ITTEN',
+    num: '23',
+    cat: 'SLIDE 23 — CERCHIO DI ITTEN',
     title: 'Il cerchio cromatico di Itten',
     desc: 'La ruota cromatica dei primari, secondari e la legge dei complementari neutralizzanti.',
     thumb: 'img/diagram_color_wheel.png',
@@ -1290,7 +1363,7 @@ window.slideDefinitions = [
     render: () => `<div class="w-full h-full bg-[#faf7f2] relative flex flex-col justify-between p-10 md:p-14 select-none overflow-hidden text-[#171412]">
             <div class="flex justify-between items-center z-20">
               <p class="header-meta">COLORIMETRIA APPLICATA</p>
-              <p class="header-meta">MODULO 1 &nbsp;|&nbsp; FOUNDATION &nbsp;&nbsp; <strong class="text-[#1c1917] text-sm">15</strong></p>
+              <p class="header-meta">MODULO 1 &nbsp;|&nbsp; FOUNDATION &nbsp;&nbsp; <strong class="text-[#1c1917] text-sm">23</strong></p>
             </div>
 
             <div class="flex w-full flex-grow items-stretch my-auto z-10">
@@ -1353,8 +1426,8 @@ window.slideDefinitions = [
   },
 
   {
-    num: '16',
-    cat: 'SLIDE 16 (REF) — STATEMENT BLUSH',
+    num: '24',
+    cat: 'SLIDE 24 — STATEMENT BLUSH',
     title: '«Il fototipo è in superficie, il sottotono decide il colore.»',
     desc: 'Layout editoriale su fondo blush (#F1B5CB) con macro occhio e formula aurea in corsivo magenta.',
     thumb: 'img/slide05_macro_model.jpg',
@@ -1363,7 +1436,7 @@ window.slideDefinitions = [
             <!-- Header matching slide 5 -->
             <div class="flex justify-between items-center z-20">
               <p class="header-meta text-[#171412]/75">FILOSOFIA DEL COLORE</p>
-              <p class="header-meta text-[#171412]/75">MODULO 1 &nbsp;|&nbsp; FOUNDATION &nbsp;&nbsp; <strong class="text-[#1c1917] text-sm">16</strong></p>
+              <p class="header-meta text-[#171412]/75">MODULO 1 &nbsp;|&nbsp; FOUNDATION &nbsp;&nbsp; <strong class="text-[#1c1917] text-sm">24</strong></p>
             </div>
 
             <!-- Main Content Area with Model Right and Quote Left -->
@@ -1401,8 +1474,8 @@ window.slideDefinitions = [
   },
 
   {
-    num: '17',
-    cat: 'SLIDE 17 (REF) — VIRAGGI E NEUTRALIZZAZIONE',
+    num: '25',
+    cat: 'SLIDE 25 — VIRAGGI E NEUTRALIZZAZIONE',
     title: 'Viraggi e neutralizzazione',
     desc: '3 casi di correzione cromatica con campioni colore e neutralizzatori complementari.',
     thumb: 'img/ai_texture_cream.jpg',
@@ -1410,7 +1483,7 @@ window.slideDefinitions = [
     render: () => `<div class="w-full h-full bg-[#faf7f2] relative flex flex-col justify-between p-10 md:p-14 select-none overflow-hidden text-[#171412]">
             <div class="flex justify-between items-center z-20">
               <p class="header-meta">CORREZIONE CROMATICA</p>
-              <p class="header-meta">MODULO 1 &nbsp;|&nbsp; FOUNDATION &nbsp;&nbsp; <strong class="text-[#1c1917] text-sm">17</strong></p>
+              <p class="header-meta">MODULO 1 &nbsp;|&nbsp; FOUNDATION &nbsp;&nbsp; <strong class="text-[#1c1917] text-sm">25</strong></p>
             </div>
 
             <div class="flex w-full flex-grow flex-col justify-center my-auto z-10 py-1">
@@ -1471,8 +1544,321 @@ window.slideDefinitions = [
   },
 
   {
-    num: '18',
-    cat: 'SLIDE 18 (REF) — OPENER STRUMENTAZIONE',
+    num: '26',
+    cat: 'SLIDE 26 — CONTAMINAZIONE CROCIATA',
+    title: 'Contaminazione crociata',
+    desc: 'I tre vettori di trasmissione nel setting PMU e il protocollo di prevenzione con barriere monouso e DPI.',
+    thumb: 'img/slide05_macro_model.jpg',
+    refCrop: 'ref_crops/ref_slide_02.png',
+    render: () => `<div class="w-full h-full bg-[#faf7f2] relative flex flex-col justify-between p-10 md:p-14 select-none overflow-hidden text-[#171412]">
+            <div class="flex justify-between items-center z-20">
+              <p class="header-meta">IGIENE E SICUREZZA CLINICA</p>
+              <p class="header-meta">MODULO 1 &nbsp;|&nbsp; FOUNDATION &nbsp;&nbsp; <strong class="text-[#1c1917] text-sm">26</strong></p>
+            </div>
+
+            <div class="flex w-full flex-grow items-stretch my-auto z-10">
+              <!-- Left Column (54%) -->
+              <div class="w-[54%] flex flex-col justify-center pr-6 py-1">
+                <svg width="64" height="20" viewBox="0 0 64 20" class="mb-4 overflow-visible" aria-hidden="true">
+                  <path d="M2,15.5 C15,12.2 33,6.2 58,4.2 C61.2,4.0 62.2,6.2 59.5,8.2 C47,13.6 25,16.4 6,17.4 C2.5,17.6 0.6,16.2 2,15.5 Z" fill="#f48fb1" opacity="0.34" style="filter: blur(1.2px);"></path>
+                  <path d="M5,14.8 C19,11.6 37,6.0 56.5,4.6 C59.4,4.4 60.2,6.5 57.6,8.0 C45,12.6 26,15.0 9,16.0 C5.6,16.2 3.8,15.3 5,14.8 Z" fill="#e5639c" opacity="0.52"></path>
+                  <path d="M20,12.2 C33,9.2 46,6.0 56.2,5.3 C58.3,5.2 58.8,6.8 56.8,7.9 C47.5,11.0 34,12.8 22,13.4 C19.5,13.5 18.6,12.6 20,12.2 Z" fill="#c93678" opacity="0.72"></path>
+                </svg>
+
+                <h2 class="serif-title text-[#171412] mb-4 pb-1 leading-[0.96]" style="font-size: clamp(24px, 3.25cqw, 62px);">
+                  Contaminazione<br><span class="pink-italic">crociata</span>
+                </h2>
+
+                <p class="text-xs md:text-sm text-[#292524] max-w-md leading-[1.5] mb-5">
+                  Ogni contatto non protetto trasferisce microrganismi da una superficie all'altra. Nel PMU la catena si interrompe prima del gesto, non dopo.
+                </p>
+
+                <div class="flex flex-col max-w-md">
+                  <div class="flex items-start gap-4 py-2.5 border-t border-[#eadfd8]">
+                    <span class="serif-title text-3xl leading-none text-[#c0568f] w-9 flex-shrink-0">01</span>
+                    <div>
+                      <h4 class="text-[12px] font-bold uppercase tracking-wider text-[#1c1917]">Mani e guanti</h4>
+                      <p class="text-[11px] md:text-xs text-[#57534e] leading-snug mt-0.5">Igiene idroalcolica prima e dopo ogni cliente. Guanti monouso cambiati a ogni passaggio critico, mai riutilizzati.</p>
+                    </div>
+                  </div>
+
+                  <div class="flex items-start gap-4 py-2.5 border-t border-[#eadfd8]">
+                    <span class="serif-title text-3xl leading-none text-[#c0568f] w-9 flex-shrink-0">02</span>
+                    <div>
+                      <h4 class="text-[12px] font-bold uppercase tracking-wider text-[#1c1917]">Superfici e barriere</h4>
+                      <p class="text-[11px] md:text-xs text-[#57534e] leading-snug mt-0.5">Pellicola monouso su lettino, lampada e manipolo; telo assorbente sterile sotto la zona di lavoro.</p>
+                    </div>
+                  </div>
+
+                  <div class="flex items-start gap-4 py-2.5 border-t border-b border-[#eadfd8]">
+                    <span class="serif-title text-3xl leading-none text-[#c0568f] w-9 flex-shrink-0">03</span>
+                    <div>
+                      <h4 class="text-[12px] font-bold uppercase tracking-wider text-[#1c1917]">Oggetti personali</h4>
+                      <p class="text-[11px] md:text-xs text-[#57534e] leading-snug mt-0.5">Il cellulare è il vettore più sottovalutato: vietato in area sterile o protetto da pellicola dedicata.</p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Right Column (46%) Clinical Macro with Diagonal Cut -->
+              <div class="w-[46%] h-full relative overflow-hidden cut-slide7-eye shadow-2xl">
+                <img src="img/slide05_macro_model.jpg" class="w-full h-full object-cover object-center" alt="Dettaglio clinico dell'area perioculare">
+                <div class="absolute bottom-6 left-6 max-w-[205px] pl-3 border-l-2 border-[#d8318a]">
+                  <p class="header-meta text-[#171412] text-[9px] mb-1">CATENA DI CONTAGIO</p>
+                  <p class="text-[11px] text-[#292524] leading-snug"><strong class="text-[#d8318a]">3 veicoli</strong> riconosciuti: mani, superfici e oggetti personali.</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="flex items-center space-x-3 z-20">
+              <div class="w-10 h-[2px] bg-[#d8318a]"></div>
+              <p class="header-meta text-[#78716c]">PREVENZIONE DEI VETTORI</p>
+            </div>
+          </div>`
+  },
+
+  {
+    num: '27',
+    cat: 'SLIDE 27 — POSTAZIONE STERILE',
+    title: 'La postazione sterile',
+    desc: 'Protocollo in quattro fasi: sanificazione, barriere monouso, DPI e smaltimento in contenitori dedicati.',
+    thumb: 'img/ai_texture_cream.jpg',
+    refCrop: 'ref_crops/ref_slide_02.png',
+    render: () => `<div class="w-full h-full relative select-none overflow-hidden flex flex-col justify-between p-10 md:p-14" style="background-color: #F1B5CB;">
+            <div class="flex justify-between items-center z-20">
+              <p class="header-meta text-[#171412]/75">PROTOCOLLO OPERATIVO</p>
+              <p class="header-meta text-[#171412]/75">MODULO 1 &nbsp;|&nbsp; FOUNDATION &nbsp;&nbsp; <strong class="text-[#1c1917] text-sm">27</strong></p>
+            </div>
+
+            <div class="flex w-full flex-grow flex-col justify-center z-10 py-2">
+              <div class="flex items-end justify-between mb-6 gap-8">
+                <div class="max-w-2xl">
+                  <h2 class="serif-title text-[#171412] leading-[0.96] pb-1 mb-3" style="font-size: clamp(24px, 3.25cqw, 62px);">
+                    La postazione<br><span class="pink-italic">sterile</span>
+                  </h2>
+                  <p class="text-xs md:text-sm text-[#3f2a2e] max-w-xl leading-[1.5]">
+                    Il campo di lavoro si costruisce in quattro fasi sequenziali. Ogni barriera protegge la cliente e la professionista: la contaminazione si previene prima che il dermografo entri in azione.
+                  </p>
+                </div>
+                <div class="hidden md:flex flex-col items-end flex-shrink-0">
+                  <div class="w-12 h-12 rounded-full bg-[#d8318a] text-white flex items-center justify-center shadow-md">
+                    <i class="fa-solid fa-shield-virus text-lg"></i>
+                  </div>
+                  <p class="header-meta text-[#3f2a2e] mt-2 text-[9px]">RISCHIO CONTROLLATO</p>
+                </div>
+              </div>
+
+              <!-- Four Sequential Phases -->
+              <div class="grid grid-cols-4 gap-0 border-t-2 border-[#171412]/15 pt-5">
+                <div class="pr-4">
+                  <span class="serif-title text-4xl text-[#a55572] leading-none">01</span>
+                  <h3 class="text-[12px] font-bold uppercase tracking-wider text-[#171412] mt-2 mb-1">Sanificazione</h3>
+                  <p class="text-[11px] md:text-xs text-[#3f2a2e] leading-snug">Detersione e disinfezione della superficie con prodotto conforme; asciugatura completa prima delle barriere.</p>
+                </div>
+                <div class="px-4 border-l border-[#171412]/15">
+                  <span class="serif-title text-4xl text-[#a55572] leading-none">02</span>
+                  <h3 class="text-[12px] font-bold uppercase tracking-wider text-[#171412] mt-2 mb-1">Barriere monouso</h3>
+                  <p class="text-[11px] md:text-xs text-[#3f2a2e] leading-snug">Pellicola su lettino, lampada e manipolo; copricuscinetto e telo assorbente sterile nella zona operativa.</p>
+                </div>
+                <div class="px-4 border-l border-[#171412]/15">
+                  <span class="serif-title text-4xl text-[#a55572] leading-none">03</span>
+                  <h3 class="text-[12px] font-bold uppercase tracking-wider text-[#171412] mt-2 mb-1">DPI completi</h3>
+                  <p class="text-[11px] md:text-xs text-[#3f2a2e] leading-snug">Guanti in nitrile, mascherina chirurgica e camice dedicato. Occhiali protettivi per labbra e zona perioculare.</p>
+                </div>
+                <div class="pl-4 border-l border-[#171412]/15">
+                  <span class="serif-title text-4xl text-[#a55572] leading-none">04</span>
+                  <h3 class="text-[12px] font-bold uppercase tracking-wider text-[#171412] mt-2 mb-1">Smaltimento</h3>
+                  <p class="text-[11px] md:text-xs text-[#3f2a2e] leading-snug">Cartucce e aghi in contenitore rigido per taglienti; guanti e materiali contaminati nei sacchi dedicati.</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="flex items-center space-x-3 z-20">
+              <div class="w-10 h-[2px] bg-[#d8318a]"></div>
+              <p class="header-meta text-[#171412]/75">MODULO 1 &bull; FOUNDATION</p>
+            </div>
+          </div>`
+  },
+
+  {
+    num: '28',
+    cat: 'SLIDE 28 — STERILIZZAZIONE E DISINFEZIONE',
+    title: 'Sterilizzazione e disinfezione',
+    desc: 'Differenze cliniche tra autoclave e disinfezione di alto livello; gestione corretta degli aghi monouso.',
+    thumb: 'img/diagram_needles.png',
+    refCrop: 'ref_crops/ref_slide_04.png',
+    render: () => `<div class="w-full h-full bg-[#faf7f2] relative flex flex-col justify-between p-10 md:p-14 select-none overflow-hidden text-[#171412]">
+            <div class="flex justify-between items-center z-20">
+              <p class="header-meta">PROTOCOLLI DI STERILITÀ</p>
+              <p class="header-meta">MODULO 1 &nbsp;|&nbsp; FOUNDATION &nbsp;&nbsp; <strong class="text-[#1c1917] text-sm">28</strong></p>
+            </div>
+
+            <div class="flex w-full flex-grow items-center my-auto z-10">
+              <!-- Left Editorial Column (38%) -->
+              <div class="w-[38%] pr-8">
+                <h2 class="serif-title text-[#171412] leading-[0.96] pb-1 mb-4" style="font-size: clamp(24px, 3.15cqw, 61px);">
+                  Sterilizzazione<br><span class="pink-italic">e disinfezione</span>
+                </h2>
+                <p class="text-xs md:text-sm text-[#292524] leading-[1.5] mb-5">
+                  Non sono sinonimi. La sterilizzazione elimina ogni forma microbica, comprese le spore; la disinfezione di alto livello riduce la carica senza garanzia di sterilità.
+                </p>
+                <div class="flex items-start gap-3 border-t border-[#e7e5e4] pt-3">
+                  <div class="w-8 h-8 rounded-full bg-[#d8318a] text-white flex items-center justify-center flex-shrink-0 text-xs shadow-sm">
+                    <i class="fa-solid fa-syringe"></i>
+                  </div>
+                  <p class="text-[11px] text-[#57534e] leading-snug">
+                    <strong class="text-[#171412]">Aghi sempre monouso:</strong> la cartuccia si apre davanti alla cliente e si smaltisce al termine della seduta.
+                  </p>
+                </div>
+              </div>
+
+              <!-- Right Comparative Columns (62%) -->
+              <div class="w-[62%] grid grid-cols-2 gap-5">
+                <div class="border-t-[3px] border-t-[#d8318a] pt-4">
+                  <div class="flex items-center gap-2 mb-2">
+                    <div class="w-8 h-8 rounded-full bg-[#d8318a] text-white flex items-center justify-center flex-shrink-0 text-xs shadow-sm">
+                      <i class="fa-solid fa-fire-flame-curved"></i>
+                    </div>
+                    <p class="header-meta text-[#171412] text-[10px]">STERILIZZAZIONE</p>
+                  </div>
+                  <h3 class="serif-title text-2xl md:text-3xl text-[#171412] mb-2">Autoclave</h3>
+                  <p class="text-[11px] md:text-xs text-[#57534e] leading-relaxed mb-3">
+                    Vapore saturo sotto pressione: 121 °C per 15–20 minuti oppure 134 °C per 3–4 minuti. Distrugge batteri, virus, funghi e spore.
+                  </p>
+                  <div class="space-y-1.5">
+                    <p class="text-[11px] text-[#292524] flex items-start gap-2"><i class="fa-solid fa-check text-[#d8318a] mt-0.5 text-[9px]"></i> Strumenti riutilizzabili in acciaio</p>
+                    <p class="text-[11px] text-[#292524] flex items-start gap-2"><i class="fa-solid fa-check text-[#d8318a] mt-0.5 text-[9px]"></i> Ciclo tracciato con indicatore chimico</p>
+                    <p class="text-[11px] text-[#292524] flex items-start gap-2"><i class="fa-solid fa-check text-[#d8318a] mt-0.5 text-[9px]"></i> Conservazione in busta sigillata</p>
+                  </div>
+                </div>
+
+                <div class="border-t-[3px] border-t-[#171412] pt-4">
+                  <div class="flex items-center gap-2 mb-2">
+                    <div class="w-8 h-8 rounded-full bg-[#171412] text-white flex items-center justify-center flex-shrink-0 text-xs shadow-sm">
+                      <i class="fa-solid fa-spray-can-sparkles"></i>
+                    </div>
+                    <p class="header-meta text-[#171412] text-[10px]">DISINFEZIONE</p>
+                  </div>
+                  <h3 class="serif-title text-2xl md:text-3xl text-[#171412] mb-2">Alto livello</h3>
+                  <p class="text-[11px] md:text-xs text-[#57534e] leading-relaxed mb-3">
+                    Azione chimica su superfici e strumenti non critici. Riduce la carica microbica ma non garantisce l'eliminazione delle spore.
+                  </p>
+                  <div class="space-y-1.5">
+                    <p class="text-[11px] text-[#292524] flex items-start gap-2"><i class="fa-solid fa-check text-[#171412] mt-0.5 text-[9px]"></i> Superfici, lettino e lampada</p>
+                    <p class="text-[11px] text-[#292524] flex items-start gap-2"><i class="fa-solid fa-check text-[#171412] mt-0.5 text-[9px]"></i> Rispetto dei tempi di contatto</p>
+                    <p class="text-[11px] text-[#292524] flex items-start gap-2"><i class="fa-solid fa-check text-[#171412] mt-0.5 text-[9px]"></i> Mai sostituto dell'autoclave</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="flex items-center space-x-3 z-20">
+              <div class="w-10 h-[2px] bg-[#d8318a]"></div>
+              <p class="header-meta text-[#78716c]">GERARCHIA DELLA STERILITÀ</p>
+            </div>
+          </div>`
+  },
+
+  {
+    num: '29',
+    cat: 'SLIDE 29 — CONTROINDICAZIONI E CONSENSO',
+    title: 'Controindicazioni e consenso informato',
+    desc: 'Distinzione clinica tra controindicazioni assolute e relative; valore medico-legale dell\'anamnesi e del consenso.',
+    thumb: 'img/slide09_model.jpg',
+    refCrop: 'ref_crops/ref_slide_09.png',
+    render: () => `<div class="w-full h-full bg-[#261c21] relative flex flex-col justify-between p-10 md:p-14 select-none overflow-hidden text-white" style="background-image: radial-gradient(circle at 18% 26%, rgba(216, 49, 138, 0.12) 0%, transparent 55%);">
+            <div class="flex justify-between items-center z-20 relative">
+              <p class="header-meta text-white/75" style="letter-spacing: 0.16em;">LIMITI CLINICI E TUTELA LEGALE</p>
+              <p class="header-meta text-white/75" style="letter-spacing: 0.16em;">MODULO 1 &nbsp;|&nbsp; FOUNDATION &nbsp;&nbsp; <strong class="text-white text-sm">29</strong></p>
+            </div>
+
+            <div class="flex w-full flex-grow items-center z-10 my-auto">
+              <!-- Left Statement Column (40%) -->
+              <div class="w-[40%] pr-10">
+                <div class="w-12 h-12 rounded-full bg-[#d8318a] text-white flex items-center justify-center mb-5 shadow-lg">
+                  <i class="fa-solid fa-triangle-exclamation text-lg"></i>
+                </div>
+                <h1 class="serif-title text-white leading-[0.95] pb-1 mb-4" style="font-size: clamp(24px, 2.9cqw, 56px);">
+                  Controindicazioni<br>
+                  <span style="color: #a55572; font-style: italic;">e consenso</span><br>
+                  informato.
+                </h1>
+                <p class="text-xs md:text-sm text-white/80 leading-[1.55] max-w-sm">
+                  Saper dire di no è parte del protocollo. Un'anamnesi incompleta espone la cliente a rischio biologico e la professionista a responsabilità professionale.
+                </p>
+              </div>
+
+              <!-- Right Clinical Two-Column List (60%) -->
+              <div class="w-[60%] grid grid-cols-2 gap-8 pl-8 border-l border-white/15">
+                <div>
+                  <p class="header-meta text-white/60 text-[10px] mb-3">ASSOLUTE</p>
+                  <div class="space-y-3.5">
+                    <div class="flex items-start gap-3">
+                      <span class="serif-title text-2xl text-[#d8318a] leading-none flex-shrink-0 w-6">01</span>
+                      <div>
+                        <h4 class="text-[12px] font-bold text-white uppercase tracking-wider">Infezioni attive</h4>
+                        <p class="text-[11px] text-white/70 leading-snug mt-0.5">Herpes in fase attiva, dermatiti, micosi e ferite aperte nella zona da trattare.</p>
+                      </div>
+                    </div>
+                    <div class="flex items-start gap-3">
+                      <span class="serif-title text-2xl text-[#d8318a] leading-none flex-shrink-0 w-6">02</span>
+                      <div>
+                        <h4 class="text-[12px] font-bold text-white uppercase tracking-wider">Allergie accertate</h4>
+                        <p class="text-[11px] text-white/70 leading-snug mt-0.5">Reazioni note a pigmenti, anestetici topici o materiali della cartuccia.</p>
+                      </div>
+                    </div>
+                    <div class="flex items-start gap-3">
+                      <span class="serif-title text-2xl text-[#d8318a] leading-none flex-shrink-0 w-6">03</span>
+                      <div>
+                        <h4 class="text-[12px] font-bold text-white uppercase tracking-wider">Coagulopatia grave</h4>
+                        <p class="text-[11px] text-white/70 leading-snug mt-0.5">Disturbi della coagulazione non compensati: rischio emorragico e cicatriziale.</p>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+
+                <div>
+                  <p class="header-meta text-white/60 text-[10px] mb-3">RELATIVE</p>
+                  <div class="space-y-3.5">
+                    <div class="flex items-start gap-3">
+                      <span class="serif-title text-2xl text-[#a55572] leading-none flex-shrink-0 w-6">01</span>
+                      <div>
+                        <h4 class="text-[12px] font-bold text-white uppercase tracking-wider">Gravidanza e allattamento</h4>
+                        <p class="text-[11px] text-white/70 leading-snug mt-0.5">Rinviare per prudenza, salvo parere medico favorevole.</p>
+                      </div>
+                    </div>
+                    <div class="flex items-start gap-3">
+                      <span class="serif-title text-2xl text-[#a55572] leading-none flex-shrink-0 w-6">02</span>
+                      <div>
+                        <h4 class="text-[12px] font-bold text-white uppercase tracking-wider">Terapie farmacologiche</h4>
+                        <p class="text-[11px] text-white/70 leading-snug mt-0.5">Anticoagulanti, isotretinoina e cortisonici modificano la risposta cutanea.</p>
+                      </div>
+                    </div>
+                    <div class="flex items-start gap-3">
+                      <span class="serif-title text-2xl text-[#a55572] leading-none flex-shrink-0 w-6">03</span>
+                      <div>
+                        <h4 class="text-[12px] font-bold text-white uppercase tracking-wider">Predisposizione ai cheloidi</h4>
+                        <p class="text-[11px] text-white/70 leading-snug mt-0.5">Valutazione caso per caso, con test e consenso specifico.</p>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="flex items-center justify-between z-20 relative">
+              <div class="flex items-center space-x-3">
+                <div class="w-10 h-[2px] bg-[#d8318a]"></div>
+                <p class="header-meta text-white/70" style="letter-spacing: 0.16em;">CONSENSO SCRITTO PRIMA DI OGNI SEDUTA</p>
+              </div>
+              <p class="header-meta text-white/50" style="letter-spacing: 0.16em;">FRIDUCHAS ACADEMY &bull; MASTER PMU</p>
+            </div>
+          </div>`
+  },
+
+  {
+    num: '30',
+    cat: 'SLIDE 30 — OPENER STRUMENTAZIONE',
     title: 'Strumentazione e Aghi',
     desc: 'Apertura del Capitolo 1.5: la meccanica del dermografo, corsa (stroke) e fisica della penetrazione.',
     thumb: 'img/sample_model_profile.jpg',
@@ -1518,8 +1904,8 @@ window.slideDefinitions = [
   },
 
   {
-    num: '19',
-    cat: 'SLIDE 19 (REF) — CONFIGURAZIONE AGHI',
+    num: '31',
+    cat: 'SLIDE 31 — CONFIGURAZIONE AGHI',
     title: 'Configurazione degli aghi',
     desc: 'Round Liner per linee e pelo singolo vs Round Shader per sfumature e campiture vellutate.',
     thumb: 'img/diagram_needles.png',
@@ -1528,7 +1914,7 @@ window.slideDefinitions = [
             <!-- Header Meta -->
             <div class="flex justify-between items-center z-20">
               <p class="header-meta">STRUMENTAZIONE DI PRECISIONE</p>
-              <p class="header-meta">MODULO 1 &nbsp;|&nbsp; FOUNDATION &nbsp;&nbsp; <strong class="text-[#1c1917] text-sm">19</strong></p>
+              <p class="header-meta">MODULO 1 &nbsp;|&nbsp; FOUNDATION &nbsp;&nbsp; <strong class="text-[#1c1917] text-sm">31</strong></p>
             </div>
 
             <!-- Main Content Area: Perfectly proportioned to 16:9 canvas -->
@@ -1761,8 +2147,8 @@ window.slideDefinitions = [
   },
 
   {
-    num: '20',
-    cat: 'SLIDE 20 (REF) — STATEMENT OBSIDIAN',
+    num: '32',
+    cat: 'SLIDE 32 — STATEMENT OBSIDIAN',
     title: '«Velocità, Pressione e Tensione a tre vie.»',
     desc: 'Sfondo nero puro (#000000) con modella in penombra a filo bordo destro e titolo editoriale Playfair Display.',
     thumb: 'img/slide09_model.jpg',
@@ -1772,7 +2158,7 @@ window.slideDefinitions = [
 
             <div class="flex justify-between items-center z-20 relative">
               <p class="header-meta text-white/80" style="letter-spacing: 0.16em;">REGOLA AUREA &bull; FONDAMENTI</p>
-              <p class="header-meta text-white/80" style="letter-spacing: 0.16em;">MODULO 1 &nbsp;|&nbsp; FOUNDATION &nbsp;&nbsp; <strong class="text-white text-sm">20</strong></p>
+              <p class="header-meta text-white/80" style="letter-spacing: 0.16em;">MODULO 1 &nbsp;|&nbsp; FOUNDATION &nbsp;&nbsp; <strong class="text-white text-sm">32</strong></p>
             </div>
 
             <div class="my-auto z-20 py-1 pl-2 w-[47%] max-w-[47%]">
@@ -1792,321 +2178,8 @@ window.slideDefinitions = [
   },
 
   {
-    num: '21',
-    cat: 'SLIDE 21 (REF) — CONTAMINAZIONE CROCIATA',
-    title: 'Contaminazione crociata',
-    desc: 'I tre vettori di trasmissione nel setting PMU e il protocollo di prevenzione con barriere monouso e DPI.',
-    thumb: 'img/slide05_macro_model.jpg',
-    refCrop: 'ref_crops/ref_slide_02.png',
-    render: () => `<div class="w-full h-full bg-[#faf7f2] relative flex flex-col justify-between p-10 md:p-14 select-none overflow-hidden text-[#171412]">
-            <div class="flex justify-between items-center z-20">
-              <p class="header-meta">IGIENE E SICUREZZA CLINICA</p>
-              <p class="header-meta">MODULO 1 &nbsp;|&nbsp; FOUNDATION &nbsp;&nbsp; <strong class="text-[#1c1917] text-sm">21</strong></p>
-            </div>
-
-            <div class="flex w-full flex-grow items-stretch my-auto z-10">
-              <!-- Left Column (54%) -->
-              <div class="w-[54%] flex flex-col justify-center pr-6 py-1">
-                <svg width="64" height="20" viewBox="0 0 64 20" class="mb-4 overflow-visible" aria-hidden="true">
-                  <path d="M2,15.5 C15,12.2 33,6.2 58,4.2 C61.2,4.0 62.2,6.2 59.5,8.2 C47,13.6 25,16.4 6,17.4 C2.5,17.6 0.6,16.2 2,15.5 Z" fill="#f48fb1" opacity="0.34" style="filter: blur(1.2px);"></path>
-                  <path d="M5,14.8 C19,11.6 37,6.0 56.5,4.6 C59.4,4.4 60.2,6.5 57.6,8.0 C45,12.6 26,15.0 9,16.0 C5.6,16.2 3.8,15.3 5,14.8 Z" fill="#e5639c" opacity="0.52"></path>
-                  <path d="M20,12.2 C33,9.2 46,6.0 56.2,5.3 C58.3,5.2 58.8,6.8 56.8,7.9 C47.5,11.0 34,12.8 22,13.4 C19.5,13.5 18.6,12.6 20,12.2 Z" fill="#c93678" opacity="0.72"></path>
-                </svg>
-
-                <h2 class="serif-title text-[#171412] mb-4 pb-1 leading-[0.96]" style="font-size: clamp(24px, 3.25cqw, 62px);">
-                  Contaminazione<br><span class="pink-italic">crociata</span>
-                </h2>
-
-                <p class="text-xs md:text-sm text-[#292524] max-w-md leading-[1.5] mb-5">
-                  Ogni contatto non protetto trasferisce microrganismi da una superficie all'altra. Nel PMU la catena si interrompe prima del gesto, non dopo.
-                </p>
-
-                <div class="flex flex-col max-w-md">
-                  <div class="flex items-start gap-4 py-2.5 border-t border-[#eadfd8]">
-                    <span class="serif-title text-3xl leading-none text-[#c0568f] w-9 flex-shrink-0">01</span>
-                    <div>
-                      <h4 class="text-[12px] font-bold uppercase tracking-wider text-[#1c1917]">Mani e guanti</h4>
-                      <p class="text-[11px] md:text-xs text-[#57534e] leading-snug mt-0.5">Igiene idroalcolica prima e dopo ogni cliente. Guanti monouso cambiati a ogni passaggio critico, mai riutilizzati.</p>
-                    </div>
-                  </div>
-
-                  <div class="flex items-start gap-4 py-2.5 border-t border-[#eadfd8]">
-                    <span class="serif-title text-3xl leading-none text-[#c0568f] w-9 flex-shrink-0">02</span>
-                    <div>
-                      <h4 class="text-[12px] font-bold uppercase tracking-wider text-[#1c1917]">Superfici e barriere</h4>
-                      <p class="text-[11px] md:text-xs text-[#57534e] leading-snug mt-0.5">Pellicola monouso su lettino, lampada e manipolo; telo assorbente sterile sotto la zona di lavoro.</p>
-                    </div>
-                  </div>
-
-                  <div class="flex items-start gap-4 py-2.5 border-t border-b border-[#eadfd8]">
-                    <span class="serif-title text-3xl leading-none text-[#c0568f] w-9 flex-shrink-0">03</span>
-                    <div>
-                      <h4 class="text-[12px] font-bold uppercase tracking-wider text-[#1c1917]">Oggetti personali</h4>
-                      <p class="text-[11px] md:text-xs text-[#57534e] leading-snug mt-0.5">Il cellulare è il vettore più sottovalutato: vietato in area sterile o protetto da pellicola dedicata.</p>
-                    </div>
-                  </div>
-                </div>
-              </div>
-
-              <!-- Right Column (46%) Clinical Macro with Diagonal Cut -->
-              <div class="w-[46%] h-full relative overflow-hidden cut-slide7-eye shadow-2xl">
-                <img src="img/slide05_macro_model.jpg" class="w-full h-full object-cover object-center" alt="Dettaglio clinico dell'area perioculare">
-                <div class="absolute bottom-6 left-6 max-w-[205px] pl-3 border-l-2 border-[#d8318a]">
-                  <p class="header-meta text-[#171412] text-[9px] mb-1">CATENA DI CONTAGIO</p>
-                  <p class="text-[11px] text-[#292524] leading-snug"><strong class="text-[#d8318a]">3 veicoli</strong> riconosciuti: mani, superfici e oggetti personali.</p>
-                </div>
-              </div>
-            </div>
-
-            <div class="flex items-center space-x-3 z-20">
-              <div class="w-10 h-[2px] bg-[#d8318a]"></div>
-              <p class="header-meta text-[#78716c]">PREVENZIONE DEI VETTORI</p>
-            </div>
-          </div>`
-  },
-
-  {
-    num: '22',
-    cat: 'SLIDE 22 (REF) — POSTAZIONE STERILE',
-    title: 'La postazione sterile',
-    desc: 'Protocollo in quattro fasi: sanificazione, barriere monouso, DPI e smaltimento in contenitori dedicati.',
-    thumb: 'img/ai_texture_cream.jpg',
-    refCrop: 'ref_crops/ref_slide_02.png',
-    render: () => `<div class="w-full h-full relative select-none overflow-hidden flex flex-col justify-between p-10 md:p-14" style="background-color: #F1B5CB;">
-            <div class="flex justify-between items-center z-20">
-              <p class="header-meta text-[#171412]/75">PROTOCOLLO OPERATIVO</p>
-              <p class="header-meta text-[#171412]/75">MODULO 1 &nbsp;|&nbsp; FOUNDATION &nbsp;&nbsp; <strong class="text-[#1c1917] text-sm">22</strong></p>
-            </div>
-
-            <div class="flex w-full flex-grow flex-col justify-center z-10 py-2">
-              <div class="flex items-end justify-between mb-6 gap-8">
-                <div class="max-w-2xl">
-                  <h2 class="serif-title text-[#171412] leading-[0.96] pb-1 mb-3" style="font-size: clamp(24px, 3.25cqw, 62px);">
-                    La postazione<br><span class="pink-italic">sterile</span>
-                  </h2>
-                  <p class="text-xs md:text-sm text-[#3f2a2e] max-w-xl leading-[1.5]">
-                    Il campo di lavoro si costruisce in quattro fasi sequenziali. Ogni barriera protegge la cliente e la professionista: la contaminazione si previene prima che il dermografo entri in azione.
-                  </p>
-                </div>
-                <div class="hidden md:flex flex-col items-end flex-shrink-0">
-                  <div class="w-12 h-12 rounded-full bg-[#d8318a] text-white flex items-center justify-center shadow-md">
-                    <i class="fa-solid fa-shield-virus text-lg"></i>
-                  </div>
-                  <p class="header-meta text-[#3f2a2e] mt-2 text-[9px]">RISCHIO CONTROLLATO</p>
-                </div>
-              </div>
-
-              <!-- Four Sequential Phases -->
-              <div class="grid grid-cols-4 gap-0 border-t-2 border-[#171412]/15 pt-5">
-                <div class="pr-4">
-                  <span class="serif-title text-4xl text-[#a55572] leading-none">01</span>
-                  <h3 class="text-[12px] font-bold uppercase tracking-wider text-[#171412] mt-2 mb-1">Sanificazione</h3>
-                  <p class="text-[11px] md:text-xs text-[#3f2a2e] leading-snug">Detersione e disinfezione della superficie con prodotto conforme; asciugatura completa prima delle barriere.</p>
-                </div>
-                <div class="px-4 border-l border-[#171412]/15">
-                  <span class="serif-title text-4xl text-[#a55572] leading-none">02</span>
-                  <h3 class="text-[12px] font-bold uppercase tracking-wider text-[#171412] mt-2 mb-1">Barriere monouso</h3>
-                  <p class="text-[11px] md:text-xs text-[#3f2a2e] leading-snug">Pellicola su lettino, lampada e manipolo; copricuscinetto e telo assorbente sterile nella zona operativa.</p>
-                </div>
-                <div class="px-4 border-l border-[#171412]/15">
-                  <span class="serif-title text-4xl text-[#a55572] leading-none">03</span>
-                  <h3 class="text-[12px] font-bold uppercase tracking-wider text-[#171412] mt-2 mb-1">DPI completi</h3>
-                  <p class="text-[11px] md:text-xs text-[#3f2a2e] leading-snug">Guanti in nitrile, mascherina chirurgica e camice dedicato. Occhiali protettivi per labbra e zona perioculare.</p>
-                </div>
-                <div class="pl-4 border-l border-[#171412]/15">
-                  <span class="serif-title text-4xl text-[#a55572] leading-none">04</span>
-                  <h3 class="text-[12px] font-bold uppercase tracking-wider text-[#171412] mt-2 mb-1">Smaltimento</h3>
-                  <p class="text-[11px] md:text-xs text-[#3f2a2e] leading-snug">Cartucce e aghi in contenitore rigido per taglienti; guanti e materiali contaminati nei sacchi dedicati.</p>
-                </div>
-              </div>
-            </div>
-
-            <div class="flex items-center space-x-3 z-20">
-              <div class="w-10 h-[2px] bg-[#d8318a]"></div>
-              <p class="header-meta text-[#171412]/75">MODULO 1 &bull; FOUNDATION</p>
-            </div>
-          </div>`
-  },
-
-  {
-    num: '23',
-    cat: 'SLIDE 23 (REF) — STERILIZZAZIONE E DISINFEZIONE',
-    title: 'Sterilizzazione e disinfezione',
-    desc: 'Differenze cliniche tra autoclave e disinfezione di alto livello; gestione corretta degli aghi monouso.',
-    thumb: 'img/diagram_needles.png',
-    refCrop: 'ref_crops/ref_slide_04.png',
-    render: () => `<div class="w-full h-full bg-[#faf7f2] relative flex flex-col justify-between p-10 md:p-14 select-none overflow-hidden text-[#171412]">
-            <div class="flex justify-between items-center z-20">
-              <p class="header-meta">PROTOCOLLI DI STERILITÀ</p>
-              <p class="header-meta">MODULO 1 &nbsp;|&nbsp; FOUNDATION &nbsp;&nbsp; <strong class="text-[#1c1917] text-sm">23</strong></p>
-            </div>
-
-            <div class="flex w-full flex-grow items-center my-auto z-10">
-              <!-- Left Editorial Column (38%) -->
-              <div class="w-[38%] pr-8">
-                <h2 class="serif-title text-[#171412] leading-[0.96] pb-1 mb-4" style="font-size: clamp(24px, 3.15cqw, 61px);">
-                  Sterilizzazione<br><span class="pink-italic">e disinfezione</span>
-                </h2>
-                <p class="text-xs md:text-sm text-[#292524] leading-[1.5] mb-5">
-                  Non sono sinonimi. La sterilizzazione elimina ogni forma microbica, comprese le spore; la disinfezione di alto livello riduce la carica senza garanzia di sterilità.
-                </p>
-                <div class="flex items-start gap-3 border-t border-[#e7e5e4] pt-3">
-                  <div class="w-8 h-8 rounded-full bg-[#d8318a] text-white flex items-center justify-center flex-shrink-0 text-xs shadow-sm">
-                    <i class="fa-solid fa-syringe"></i>
-                  </div>
-                  <p class="text-[11px] text-[#57534e] leading-snug">
-                    <strong class="text-[#171412]">Aghi sempre monouso:</strong> la cartuccia si apre davanti alla cliente e si smaltisce al termine della seduta.
-                  </p>
-                </div>
-              </div>
-
-              <!-- Right Comparative Columns (62%) -->
-              <div class="w-[62%] grid grid-cols-2 gap-5">
-                <div class="border-t-[3px] border-t-[#d8318a] pt-4">
-                  <div class="flex items-center gap-2 mb-2">
-                    <div class="w-8 h-8 rounded-full bg-[#d8318a] text-white flex items-center justify-center flex-shrink-0 text-xs shadow-sm">
-                      <i class="fa-solid fa-fire-flame-curved"></i>
-                    </div>
-                    <p class="header-meta text-[#171412] text-[10px]">STERILIZZAZIONE</p>
-                  </div>
-                  <h3 class="serif-title text-2xl md:text-3xl text-[#171412] mb-2">Autoclave</h3>
-                  <p class="text-[11px] md:text-xs text-[#57534e] leading-relaxed mb-3">
-                    Vapore saturo sotto pressione: 121 °C per 15–20 minuti oppure 134 °C per 3–4 minuti. Distrugge batteri, virus, funghi e spore.
-                  </p>
-                  <div class="space-y-1.5">
-                    <p class="text-[11px] text-[#292524] flex items-start gap-2"><i class="fa-solid fa-check text-[#d8318a] mt-0.5 text-[9px]"></i> Strumenti riutilizzabili in acciaio</p>
-                    <p class="text-[11px] text-[#292524] flex items-start gap-2"><i class="fa-solid fa-check text-[#d8318a] mt-0.5 text-[9px]"></i> Ciclo tracciato con indicatore chimico</p>
-                    <p class="text-[11px] text-[#292524] flex items-start gap-2"><i class="fa-solid fa-check text-[#d8318a] mt-0.5 text-[9px]"></i> Conservazione in busta sigillata</p>
-                  </div>
-                </div>
-
-                <div class="border-t-[3px] border-t-[#171412] pt-4">
-                  <div class="flex items-center gap-2 mb-2">
-                    <div class="w-8 h-8 rounded-full bg-[#171412] text-white flex items-center justify-center flex-shrink-0 text-xs shadow-sm">
-                      <i class="fa-solid fa-spray-can-sparkles"></i>
-                    </div>
-                    <p class="header-meta text-[#171412] text-[10px]">DISINFEZIONE</p>
-                  </div>
-                  <h3 class="serif-title text-2xl md:text-3xl text-[#171412] mb-2">Alto livello</h3>
-                  <p class="text-[11px] md:text-xs text-[#57534e] leading-relaxed mb-3">
-                    Azione chimica su superfici e strumenti non critici. Riduce la carica microbica ma non garantisce l'eliminazione delle spore.
-                  </p>
-                  <div class="space-y-1.5">
-                    <p class="text-[11px] text-[#292524] flex items-start gap-2"><i class="fa-solid fa-check text-[#171412] mt-0.5 text-[9px]"></i> Superfici, lettino e lampada</p>
-                    <p class="text-[11px] text-[#292524] flex items-start gap-2"><i class="fa-solid fa-check text-[#171412] mt-0.5 text-[9px]"></i> Rispetto dei tempi di contatto</p>
-                    <p class="text-[11px] text-[#292524] flex items-start gap-2"><i class="fa-solid fa-check text-[#171412] mt-0.5 text-[9px]"></i> Mai sostituto dell'autoclave</p>
-                  </div>
-                </div>
-              </div>
-            </div>
-
-            <div class="flex items-center space-x-3 z-20">
-              <div class="w-10 h-[2px] bg-[#d8318a]"></div>
-              <p class="header-meta text-[#78716c]">GERARCHIA DELLA STERILITÀ</p>
-            </div>
-          </div>`
-  },
-
-  {
-    num: '24',
-    cat: 'SLIDE 24 (REF) — CONTROINDICAZIONI E CONSENSO',
-    title: 'Controindicazioni e consenso informato',
-    desc: 'Distinzione clinica tra controindicazioni assolute e relative; valore medico-legale dell\'anamnesi e del consenso.',
-    thumb: 'img/slide09_model.jpg',
-    refCrop: 'ref_crops/ref_slide_09.png',
-    render: () => `<div class="w-full h-full bg-[#261c21] relative flex flex-col justify-between p-10 md:p-14 select-none overflow-hidden text-white" style="background-image: radial-gradient(circle at 18% 26%, rgba(216, 49, 138, 0.12) 0%, transparent 55%);">
-            <div class="flex justify-between items-center z-20 relative">
-              <p class="header-meta text-white/75" style="letter-spacing: 0.16em;">LIMITI CLINICI E TUTELA LEGALE</p>
-              <p class="header-meta text-white/75" style="letter-spacing: 0.16em;">MODULO 1 &nbsp;|&nbsp; FOUNDATION &nbsp;&nbsp; <strong class="text-white text-sm">24</strong></p>
-            </div>
-
-            <div class="flex w-full flex-grow items-center z-10 my-auto">
-              <!-- Left Statement Column (40%) -->
-              <div class="w-[40%] pr-10">
-                <div class="w-12 h-12 rounded-full bg-[#d8318a] text-white flex items-center justify-center mb-5 shadow-lg">
-                  <i class="fa-solid fa-triangle-exclamation text-lg"></i>
-                </div>
-                <h1 class="serif-title text-white leading-[0.95] pb-1 mb-4" style="font-size: clamp(24px, 2.9cqw, 56px);">
-                  Controindicazioni<br>
-                  <span style="color: #a55572; font-style: italic;">e consenso</span><br>
-                  informato.
-                </h1>
-                <p class="text-xs md:text-sm text-white/80 leading-[1.55] max-w-sm">
-                  Saper dire di no è parte del protocollo. Un'anamnesi incompleta espone la cliente a rischio biologico e la professionista a responsabilità professionale.
-                </p>
-              </div>
-
-              <!-- Right Clinical Two-Column List (60%) -->
-              <div class="w-[60%] grid grid-cols-2 gap-8 pl-8 border-l border-white/15">
-                <div>
-                  <p class="header-meta text-white/60 text-[10px] mb-3">ASSOLUTE</p>
-                  <div class="space-y-3.5">
-                    <div class="flex items-start gap-3">
-                      <span class="serif-title text-2xl text-[#d8318a] leading-none flex-shrink-0 w-6">01</span>
-                      <div>
-                        <h4 class="text-[12px] font-bold text-white uppercase tracking-wider">Infezioni attive</h4>
-                        <p class="text-[11px] text-white/70 leading-snug mt-0.5">Herpes in fase attiva, dermatiti, micosi e ferite aperte nella zona da trattare.</p>
-                      </div>
-                    </div>
-                    <div class="flex items-start gap-3">
-                      <span class="serif-title text-2xl text-[#d8318a] leading-none flex-shrink-0 w-6">02</span>
-                      <div>
-                        <h4 class="text-[12px] font-bold text-white uppercase tracking-wider">Allergie accertate</h4>
-                        <p class="text-[11px] text-white/70 leading-snug mt-0.5">Reazioni note a pigmenti, anestetici topici o materiali della cartuccia.</p>
-                      </div>
-                    </div>
-                    <div class="flex items-start gap-3">
-                      <span class="serif-title text-2xl text-[#d8318a] leading-none flex-shrink-0 w-6">03</span>
-                      <div>
-                        <h4 class="text-[12px] font-bold text-white uppercase tracking-wider">Coagulopatia grave</h4>
-                        <p class="text-[11px] text-white/70 leading-snug mt-0.5">Disturbi della coagulazione non compensati: rischio emorragico e cicatriziale.</p>
-                      </div>
-                    </div>
-                  </div>
-                </div>
-
-                <div>
-                  <p class="header-meta text-white/60 text-[10px] mb-3">RELATIVE</p>
-                  <div class="space-y-3.5">
-                    <div class="flex items-start gap-3">
-                      <span class="serif-title text-2xl text-[#a55572] leading-none flex-shrink-0 w-6">01</span>
-                      <div>
-                        <h4 class="text-[12px] font-bold text-white uppercase tracking-wider">Gravidanza e allattamento</h4>
-                        <p class="text-[11px] text-white/70 leading-snug mt-0.5">Rinviare per prudenza, salvo parere medico favorevole.</p>
-                      </div>
-                    </div>
-                    <div class="flex items-start gap-3">
-                      <span class="serif-title text-2xl text-[#a55572] leading-none flex-shrink-0 w-6">02</span>
-                      <div>
-                        <h4 class="text-[12px] font-bold text-white uppercase tracking-wider">Terapie farmacologiche</h4>
-                        <p class="text-[11px] text-white/70 leading-snug mt-0.5">Anticoagulanti, isotretinoina e cortisonici modificano la risposta cutanea.</p>
-                      </div>
-                    </div>
-                    <div class="flex items-start gap-3">
-                      <span class="serif-title text-2xl text-[#a55572] leading-none flex-shrink-0 w-6">03</span>
-                      <div>
-                        <h4 class="text-[12px] font-bold text-white uppercase tracking-wider">Predisposizione ai cheloidi</h4>
-                        <p class="text-[11px] text-white/70 leading-snug mt-0.5">Valutazione caso per caso, con test e consenso specifico.</p>
-                      </div>
-                    </div>
-                  </div>
-                </div>
-              </div>
-            </div>
-
-            <div class="flex items-center justify-between z-20 relative">
-              <div class="flex items-center space-x-3">
-                <div class="w-10 h-[2px] bg-[#d8318a]"></div>
-                <p class="header-meta text-white/70" style="letter-spacing: 0.16em;">CONSENSO SCRITTO PRIMA DI OGNI SEDUTA</p>
-              </div>
-              <p class="header-meta text-white/50" style="letter-spacing: 0.16em;">FRIDUCHAS ACADEMY &bull; MASTER PMU</p>
-            </div>
-          </div>`
-  },
-
-  {
-    num: '25',
-    cat: 'SLIDE 25 (REF) — OPENER BROWS SPECIALIST',
+    num: '33',
+    cat: 'SLIDE 33 — OPENER BROWS SPECIALIST',
     title: 'Brows Specialist',
     desc: 'Apertura del Modulo 2: visagismo, proporzioni del volto, Golden Ratio e Brow Mapping.',
     thumb: 'img/sample_model_profile.jpg',
@@ -2155,8 +2228,8 @@ window.slideDefinitions = [
   },
 
   {
-    num: '26',
-    cat: 'SLIDE 26 (REF) — PROPORZIONI DEL VOLTO',
+    num: '34',
+    cat: 'SLIDE 34 — PROPORZIONI DEL VOLTO',
     title: 'Le proporzioni del volto',
     desc: 'Griglia di visagismo su volto a sangue: tre terzi orizzontali e cinque quinte verticali.',
     thumb: 'img/ai_macro_eye.jpg',
@@ -2179,7 +2252,7 @@ window.slideDefinitions = [
             <div class="w-[42%] h-full flex flex-col justify-between p-10 md:p-14 z-20 bg-[#faf7f2]">
               <div class="flex justify-between items-center">
                 <p class="header-meta">VISAGISMO E MORFOLOGIA</p>
-                <p class="header-meta"><strong class="text-[#1c1917] text-sm">26</strong></p>
+                <p class="header-meta"><strong class="text-[#1c1917] text-sm">34</strong></p>
               </div>
 
               <div class="my-auto py-2">
@@ -2224,8 +2297,8 @@ window.slideDefinitions = [
   },
 
   {
-    num: '27',
-    cat: 'SLIDE 27 (REF) — GOLDEN RATIO',
+    num: '35',
+    cat: 'SLIDE 35 — GOLDEN RATIO',
     title: 'La sezione aurea',
     desc: 'I tre punti guida della sopracciglia (Testa, Arco, Coda) con proporzione 2/3 e 1/3.',
     thumb: 'img/diagram_brow_golden_ratio.png',
@@ -2233,7 +2306,7 @@ window.slideDefinitions = [
     render: () => `<div class="w-full h-full relative select-none overflow-hidden flex flex-col justify-between p-10 md:p-14" style="background-color: #F1B5CB;">
             <div class="flex justify-between items-center z-20">
               <p class="header-meta text-[#171412]/75">GOLDEN RATIO DEL BROWS</p>
-              <p class="header-meta text-[#171412]/75">MODULO 2 &nbsp;|&nbsp; BROWS &nbsp;&nbsp; <strong class="text-[#1c1917] text-sm">27</strong></p>
+              <p class="header-meta text-[#171412]/75">MODULO 2 &nbsp;|&nbsp; BROWS &nbsp;&nbsp; <strong class="text-[#1c1917] text-sm">35</strong></p>
             </div>
 
             <div class="flex w-full flex-grow items-center my-auto z-10">
@@ -2321,8 +2394,8 @@ window.slideDefinitions = [
   },
 
   {
-    num: '28',
-    cat: 'SLIDE 28 (REF) — BROW MAPPING',
+    num: '36',
+    cat: 'SLIDE 36 — BROW MAPPING',
     title: 'Brow Mapping',
     desc: 'Il protocollo di mappatura in quattro passaggi: preparazione, punti guida, verifica e approvazione.',
     thumb: 'img/slide01_model_layer.png',
@@ -2337,7 +2410,7 @@ window.slideDefinitions = [
             <div class="w-[48%] h-full flex flex-col justify-between p-10 md:p-14 z-20">
               <div class="flex justify-between items-center">
                 <p class="header-meta">PROTOCOLLO DI PROGETTAZIONE</p>
-                <p class="header-meta"><strong class="text-[#1c1917] text-sm">28</strong></p>
+                <p class="header-meta"><strong class="text-[#1c1917] text-sm">36</strong></p>
               </div>
 
               <div class="my-auto py-2">
@@ -2389,8 +2462,8 @@ window.slideDefinitions = [
   },
 
   {
-    num: '29',
-    cat: 'SLIDE 29 (REF) — PANORAMICA TECNICHE',
+    num: '37',
+    cat: 'SLIDE 37 — PANORAMICA TECNICHE',
     title: 'Le tecniche delle sopracciglia',
     desc: 'Pelo realistico, Powder e Combo: tre risposte tecniche a pelle, fototipo e aspettativa.',
     thumb: 'img/slide05_macro_model.jpg',
@@ -2398,7 +2471,7 @@ window.slideDefinitions = [
     render: () => `<div class="w-full h-full bg-[#faf7f2] relative flex flex-col justify-between p-10 md:p-14 select-none overflow-hidden text-[#171412]">
             <div class="flex justify-between items-center z-20">
               <p class="header-meta">TECNICHE DI SOPRACCIGLIA</p>
-              <p class="header-meta">MODULO 2 &nbsp;|&nbsp; BROWS &nbsp;&nbsp; <strong class="text-[#1c1917] text-sm">29</strong></p>
+              <p class="header-meta">MODULO 2 &nbsp;|&nbsp; BROWS &nbsp;&nbsp; <strong class="text-[#1c1917] text-sm">37</strong></p>
             </div>
 
             <div class="flex w-full flex-grow items-stretch my-auto z-10">
@@ -2452,8 +2525,8 @@ window.slideDefinitions = [
   },
 
   {
-    num: '30',
-    cat: 'SLIDE 30 (REF) — PELO REALISTICO',
+    num: '38',
+    cat: 'SLIDE 38 — PELO REALISTICO',
     title: 'Pelo realistico con dermografo',
     desc: 'Direzione, spessore e densità del tratto per un pelo credibile e stabile nel tempo.',
     thumb: 'img/sample_model_profile.jpg',
@@ -2466,7 +2539,7 @@ window.slideDefinitions = [
             <div class="w-[50%] h-full flex flex-col justify-between p-10 md:p-14 z-20">
               <div class="flex justify-between items-center">
                 <p class="header-meta">TECNICA DEL PELO</p>
-                <p class="header-meta"><strong class="text-[#1c1917] text-sm">30</strong></p>
+                <p class="header-meta"><strong class="text-[#1c1917] text-sm">38</strong></p>
               </div>
 
               <div class="my-auto py-2">
@@ -2511,8 +2584,8 @@ window.slideDefinitions = [
   },
 
   {
-    num: '31',
-    cat: 'SLIDE 31 (REF) — POWDER BROWS',
+    num: '39',
+    cat: 'SLIDE 39 — POWDER BROWS',
     title: 'Powder Brows',
     desc: 'Il gradiente di intensità dalla testa alla coda e la risposta tecnica alle pelli grasse.',
     thumb: 'img/ai_texture_cream.jpg',
@@ -2520,7 +2593,7 @@ window.slideDefinitions = [
     render: () => `<div class="w-full h-full relative select-none overflow-hidden flex flex-col justify-between p-10 md:p-14" style="background-color: #F1B5CB;">
             <div class="flex justify-between items-center z-20">
               <p class="header-meta text-[#171412]/75">TECNICA POWDER</p>
-              <p class="header-meta text-[#171412]/75">MODULO 2 &nbsp;|&nbsp; BROWS &nbsp;&nbsp; <strong class="text-[#1c1917] text-sm">31</strong></p>
+              <p class="header-meta text-[#171412]/75">MODULO 2 &nbsp;|&nbsp; BROWS &nbsp;&nbsp; <strong class="text-[#1c1917] text-sm">39</strong></p>
             </div>
 
             <div class="flex w-full flex-grow items-center my-auto z-10">
@@ -2583,68 +2656,8 @@ window.slideDefinitions = [
   },
 
   {
-    num: '32',
-    cat: 'SLIDE 32 (REF) — TABELLA DECISIONALE',
-    title: 'Quale tecnica scegliere',
-    desc: 'Tabella decisionale per pelle, fototipo e aspettativa: pelo, powder o combo.',
-    thumb: 'img/ai_cover_model.jpg',
-    refCrop: 'ref_crops/ref_slide_03.png',
-    render: () => `<div class="w-full h-full bg-[#faf7f2] relative flex select-none overflow-hidden text-[#171412]">
-            <div class="absolute right-0 top-0 bottom-0 w-[44%] bg-[#f5c8da] z-0 pointer-events-none cut-slide1-pink"></div>
-            <div class="absolute right-0 top-0 bottom-0 w-[41%] overflow-hidden z-10 pointer-events-none cut-slide1-photo">
-              <img src="img/ai_cover_model.jpg" class="w-full h-full object-cover" style="object-position: 50% 22%; filter: brightness(1.02) contrast(1.02) saturate(0.96);" alt="Ritratto beauty per scelta della tecnica">
-            </div>
-
-            <div class="w-[62%] h-full flex flex-col justify-between p-10 md:p-14 z-20 relative">
-              <div class="flex justify-between items-center">
-                <p class="header-meta">TABELLA DECISIONALE</p>
-                <p class="header-meta"><strong class="text-[#1c1917] text-sm">32</strong></p>
-              </div>
-
-              <div class="my-auto py-2 max-w-2xl">
-                <h2 class="serif-title text-[#171412] mb-4 pb-1 leading-[0.96]" style="font-size: clamp(28px, 3.1cqw, 60px);">
-                  Quale tecnica<br><span class="pink-italic">scegliere</span>
-                </h2>
-                <p class="text-xs md:text-sm text-[#292524] leading-[1.55] mb-6 max-w-lg">
-                  La scelta non è estetica: dipende da pelle, pori, età e aspettativa. La tecnica segue la biologia, non il contrario.
-                </p>
-
-                <div class="flex flex-col space-y-4">
-                  <div class="flex items-start gap-4">
-                    <span class="serif-title text-3xl leading-none text-[#d8318a] w-9 flex-shrink-0">01</span>
-                    <div>
-                      <h4 class="text-[12px] font-bold uppercase tracking-wider text-[#1c1917]">Pelle normale o secca</h4>
-                      <p class="text-[11px] md:text-xs text-[#57534e] leading-snug mt-0.5">Pelo realistico: massima definizione del tratto e direzione naturale.</p>
-                    </div>
-                  </div>
-                  <div class="flex items-start gap-4">
-                    <span class="serif-title text-3xl leading-none text-[#d8318a] w-9 flex-shrink-0">02</span>
-                    <div>
-                      <h4 class="text-[12px] font-bold uppercase tracking-wider text-[#1c1917]">Pelle grassa o pori dilatati</h4>
-                      <p class="text-[11px] md:text-xs text-[#57534e] leading-snug mt-0.5">Powder Brows: il pixel resiste alla produzione sebacea e satura senza traumi.</p>
-                    </div>
-                  </div>
-                  <div class="flex items-start gap-4">
-                    <span class="serif-title text-3xl leading-none text-[#d8318a] w-9 flex-shrink-0">03</span>
-                    <div>
-                      <h4 class="text-[12px] font-bold uppercase tracking-wider text-[#1c1917]">Pelle matura o correzioni</h4>
-                      <p class="text-[11px] md:text-xs text-[#57534e] leading-snug mt-0.5">Combo Brows: pienezza tridimensionale e direzione del pelo nello stesso progetto.</p>
-                    </div>
-                  </div>
-                </div>
-              </div>
-
-              <div class="flex items-center space-x-3">
-                <div class="w-10 h-[2px] bg-[#d8318a]"></div>
-                <p class="header-meta text-[#78716c]">LA TECNICA SEGUE LA PELLE</p>
-              </div>
-            </div>
-          </div>`
-  },
-
-  {
-    num: '33',
-    cat: 'SLIDE 33 (REF) — COMBO BROWS',
+    num: '40',
+    cat: 'SLIDE 40 — COMBO BROWS',
     title: 'Combo Brows',
     desc: 'L\'unione di precisione realistica e pienezza tridimensionale: pelo nella testa e nel dorso, sfumatura nel cuore e nella coda.',
     thumb: 'img/slide05_macro_model.jpg',
@@ -2653,7 +2666,7 @@ window.slideDefinitions = [
             <div class="w-[56%] h-full flex flex-col justify-between p-10 md:p-14 z-20">
               <div class="flex justify-between items-center">
                 <p class="header-meta">TECNICA COMBINATA</p>
-                <p class="header-meta">MODULO 2 &nbsp;|&nbsp; BROWS &nbsp;&nbsp; <strong class="text-[#1c1917] text-sm">33</strong></p>
+                <p class="header-meta">MODULO 2 &nbsp;|&nbsp; BROWS &nbsp;&nbsp; <strong class="text-[#1c1917] text-sm">40</strong></p>
               </div>
 
               <div class="my-auto py-2 max-w-xl">
@@ -2710,8 +2723,8 @@ window.slideDefinitions = [
   },
 
   {
-    num: '34',
-    cat: 'SLIDE 34 (REF) — MAPPATURA COMBO',
+    num: '41',
+    cat: 'SLIDE 41 — MAPPATURA COMBO',
     title: 'La mappa della combo',
     desc: 'Zone a pelo e zone a sfumatura: testa e dorso richiedono direzione, cuore e coda richiedono densità.',
     thumb: 'img/slide07_macro_eye.jpg',
@@ -2719,7 +2732,7 @@ window.slideDefinitions = [
     render: () => `<div class="w-full h-full bg-[#F1B5CB] relative flex flex-col justify-between p-10 md:p-14 select-none overflow-hidden text-[#171412]">
             <div class="flex justify-between items-center z-20">
               <p class="header-meta text-[#171412]/75">MAPPATURA COMBO</p>
-              <p class="header-meta text-[#171412]/75">MODULO 2 &nbsp;|&nbsp; BROWS &nbsp;&nbsp; <strong class="text-[#1c1917] text-sm">34</strong></p>
+              <p class="header-meta text-[#171412]/75">MODULO 2 &nbsp;|&nbsp; BROWS &nbsp;&nbsp; <strong class="text-[#1c1917] text-sm">41</strong></p>
             </div>
 
             <div class="flex w-full flex-grow items-center my-auto z-10">
@@ -2814,8 +2827,68 @@ window.slideDefinitions = [
   },
 
   {
-    num: '35',
-    cat: 'SLIDE 35 (REF) — ERRORI TECNICI',
+    num: '42',
+    cat: 'SLIDE 42 — TABELLA DECISIONALE',
+    title: 'Quale tecnica scegliere',
+    desc: 'Tabella decisionale per pelle, fototipo e aspettativa: pelo, powder o combo.',
+    thumb: 'img/ai_cover_model.jpg',
+    refCrop: 'ref_crops/ref_slide_03.png',
+    render: () => `<div class="w-full h-full bg-[#faf7f2] relative flex select-none overflow-hidden text-[#171412]">
+            <div class="absolute right-0 top-0 bottom-0 w-[44%] bg-[#f5c8da] z-0 pointer-events-none cut-slide1-pink"></div>
+            <div class="absolute right-0 top-0 bottom-0 w-[41%] overflow-hidden z-10 pointer-events-none cut-slide1-photo">
+              <img src="img/ai_cover_model.jpg" class="w-full h-full object-cover" style="object-position: 50% 22%; filter: brightness(1.02) contrast(1.02) saturate(0.96);" alt="Ritratto beauty per scelta della tecnica">
+            </div>
+
+            <div class="w-[62%] h-full flex flex-col justify-between p-10 md:p-14 z-20 relative">
+              <div class="flex justify-between items-center">
+                <p class="header-meta">TABELLA DECISIONALE</p>
+                <p class="header-meta"><strong class="text-[#1c1917] text-sm">42</strong></p>
+              </div>
+
+              <div class="my-auto py-2 max-w-2xl">
+                <h2 class="serif-title text-[#171412] mb-4 pb-1 leading-[0.96]" style="font-size: clamp(28px, 3.1cqw, 60px);">
+                  Quale tecnica<br><span class="pink-italic">scegliere</span>
+                </h2>
+                <p class="text-xs md:text-sm text-[#292524] leading-[1.55] mb-6 max-w-lg">
+                  La scelta non è estetica: dipende da pelle, pori, età e aspettativa. La tecnica segue la biologia, non il contrario.
+                </p>
+
+                <div class="flex flex-col space-y-4">
+                  <div class="flex items-start gap-4">
+                    <span class="serif-title text-3xl leading-none text-[#d8318a] w-9 flex-shrink-0">01</span>
+                    <div>
+                      <h4 class="text-[12px] font-bold uppercase tracking-wider text-[#1c1917]">Pelle normale o secca</h4>
+                      <p class="text-[11px] md:text-xs text-[#57534e] leading-snug mt-0.5">Pelo realistico: massima definizione del tratto e direzione naturale.</p>
+                    </div>
+                  </div>
+                  <div class="flex items-start gap-4">
+                    <span class="serif-title text-3xl leading-none text-[#d8318a] w-9 flex-shrink-0">02</span>
+                    <div>
+                      <h4 class="text-[12px] font-bold uppercase tracking-wider text-[#1c1917]">Pelle grassa o pori dilatati</h4>
+                      <p class="text-[11px] md:text-xs text-[#57534e] leading-snug mt-0.5">Powder Brows: il pixel resiste alla produzione sebacea e satura senza traumi.</p>
+                    </div>
+                  </div>
+                  <div class="flex items-start gap-4">
+                    <span class="serif-title text-3xl leading-none text-[#d8318a] w-9 flex-shrink-0">03</span>
+                    <div>
+                      <h4 class="text-[12px] font-bold uppercase tracking-wider text-[#1c1917]">Pelle matura o correzioni</h4>
+                      <p class="text-[11px] md:text-xs text-[#57534e] leading-snug mt-0.5">Combo Brows: pienezza tridimensionale e direzione del pelo nello stesso progetto.</p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <div class="flex items-center space-x-3">
+                <div class="w-10 h-[2px] bg-[#d8318a]"></div>
+                <p class="header-meta text-[#78716c]">LA TECNICA SEGUE LA PELLE</p>
+              </div>
+            </div>
+          </div>`
+  },
+
+  {
+    num: '43',
+    cat: 'SLIDE 43 — ERRORI TECNICI',
     title: 'Gli errori che si vedono',
     desc: 'Linee nette, iper-saturazione e viraggi a grigio: i tre errori tecnici che invecchiano una sopracciglia.',
     thumb: 'img/slide09_model.jpg',
@@ -2829,7 +2902,7 @@ window.slideDefinitions = [
             <div class="w-[64%] h-full flex flex-col justify-between p-10 md:p-14 z-20 relative">
               <div class="flex justify-between items-center">
                 <p class="header-meta text-white/75" style="letter-spacing: 0.16em;">ERRORI TECNICI</p>
-                <p class="header-meta text-white/75" style="letter-spacing: 0.16em;">MODULO 2 &nbsp;|&nbsp; BROWS &nbsp;&nbsp; <strong class="text-white text-sm">35</strong></p>
+                <p class="header-meta text-white/75" style="letter-spacing: 0.16em;">MODULO 2 &nbsp;|&nbsp; BROWS &nbsp;&nbsp; <strong class="text-white text-sm">43</strong></p>
               </div>
 
               <div class="my-auto py-2 max-w-2xl">
@@ -2877,8 +2950,8 @@ window.slideDefinitions = [
   },
 
   {
-    num: '36',
-    cat: 'SLIDE 36 (REF) — SEDUTA DI RITOCCO',
+    num: '44',
+    cat: 'SLIDE 44 — SEDUTA DI RITOCCO',
     title: 'La seduta di ritocco',
     desc: 'Quando intervenire, cosa correggere e come verificare l\'omogeneità dopo la guarigione.',
     thumb: 'img/sample_model_profile.jpg',
@@ -2896,7 +2969,7 @@ window.slideDefinitions = [
             <div class="w-[58%] h-full flex flex-col justify-between p-10 md:p-14 z-20">
               <div class="flex justify-between items-center">
                 <p class="header-meta">PROTOCOLLO DI RITOCCO</p>
-                <p class="header-meta">MODULO 2 &nbsp;|&nbsp; BROWS &nbsp;&nbsp; <strong class="text-[#1c1917] text-sm">36</strong></p>
+                <p class="header-meta">MODULO 2 &nbsp;|&nbsp; BROWS &nbsp;&nbsp; <strong class="text-[#1c1917] text-sm">44</strong></p>
               </div>
 
               <div class="my-auto py-2 max-w-xl">
@@ -2954,8 +3027,8 @@ window.slideDefinitions = [
   },
 
   {
-    num: '37',
-    cat: 'SLIDE 37 (REF) — AFTERCARE',
+    num: '45',
+    cat: 'SLIDE 45 — AFTERCARE',
     title: 'La cura domiciliare',
     desc: 'Le istruzioni domiciliari per le sopracciglia: pulizia, protezione e cosa evitare nei primi giorni.',
     thumb: 'img/ai_texture_cream.jpg',
@@ -2964,7 +3037,7 @@ window.slideDefinitions = [
             <div class="w-[56%] h-full flex flex-col justify-between p-10 md:p-14 z-20 relative">
               <div class="flex justify-between items-center">
                 <p class="header-meta text-[#171412]/75">CURA DOMICILIARE</p>
-                <p class="header-meta text-[#171412]/75">MODULO 2 &nbsp;|&nbsp; BROWS &nbsp;&nbsp; <strong class="text-[#1c1917] text-sm">37</strong></p>
+                <p class="header-meta text-[#171412]/75">MODULO 2 &nbsp;|&nbsp; BROWS &nbsp;&nbsp; <strong class="text-[#1c1917] text-sm">45</strong></p>
               </div>
 
               <div class="my-auto py-2 max-w-xl">
@@ -3031,8 +3104,8 @@ window.slideDefinitions = [
   },
 
   {
-    num: '38',
-    cat: 'SLIDE 38 (REF) — CHIUSURA MODULO 2',
+    num: '46',
+    cat: 'SLIDE 46 — CHIUSURA MODULO 2',
     title: 'La tecnica è un mezzo',
     desc: 'Chiusura del Modulo 2: il progetto viene prima del gesto tecnico. Prossimo modulo: Lips.',
     thumb: 'img/slide09_model.jpg',
@@ -3046,7 +3119,7 @@ window.slideDefinitions = [
             <div class="w-[64%] h-full flex flex-col justify-between p-10 md:p-14 z-20 relative">
               <div class="flex justify-between items-center">
                 <p class="header-meta text-white/75" style="letter-spacing: 0.16em;">CHIUSURA MODULO 2</p>
-                <p class="header-meta text-white/75" style="letter-spacing: 0.16em;">BROWS SPECIALIST &nbsp;&nbsp; <strong class="text-white text-sm">38</strong></p>
+                <p class="header-meta text-white/75" style="letter-spacing: 0.16em;">BROWS SPECIALIST &nbsp;&nbsp; <strong class="text-white text-sm">46</strong></p>
               </div>
 
               <div class="my-auto py-2 max-w-2xl">
