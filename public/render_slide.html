@@ -81,21 +81,6 @@
     .cut-slide7-eye {
       clip-path: polygon(14% 0, 100% 0, 100% 100%, 0% 100%);
     }
-
-    .slide-logo {
-      position: absolute;
-      right: 64px;
-      bottom: 54px;
-      width: 185px;
-      height: auto;
-      z-index: 30;
-      pointer-events: none;
-      user-select: none;
-    }
-    .slide-logo-safe-left { right: auto; left: 740px; bottom: 38px; width: 142px; }
-    .slide-logo-safe-mid { right: auto; left: 854px; bottom: 38px; width: 142px; }
-    .slide-logo-on-light { opacity: 0.48; mix-blend-mode: multiply; }
-    .slide-logo-on-color { opacity: 0.88; mix-blend-mode: normal; filter: drop-shadow(0 1px 1px rgba(0, 0, 0, 0.18)); }
   </style>
 </head>
 
@@ -109,37 +94,7 @@
     const stage = document.getElementById('slide-stage');
     if (window.slideDefinitions && window.slideDefinitions[slideIdx]) {
       const def = window.slideDefinitions[slideIdx];
-      const html = def.render();
-      stage.innerHTML = html;
-
-      const plain = html
-        .replace(/<style[\s\S]*?<\/style>/gi, ' ')
-        .replace(/<[^>]*>/g, ' ')
-        .replace(/&[a-z]+;/gi, ' ')
-        .replace(/\s+/g, ' ');
-      if (!/friduchas|master pmu|academy/i.test(plain)) {
-        const forceSignature = /data-logo="signature"/i.test(html);
-        const isDark = /bg-\[#000000\]|bg-\[#1a1618\]|bg-\[#261c21\]|background-color:\s*#000000|background-color:\s*#0b090a/i.test(html);
-        const isBlush = /#F1B5CB|#f1b5cb/i.test(html);
-        const hasLeftPortrait = /<div class="w-\[(?:50|52|58)%\] h-full relative[\s\S]*?<img/i.test(html);
-        const hasRightFace = !hasLeftPortrait && /(?:slide03_clean_model|slide03_model_layer|slide05_macro_model|slide07_macro_eye|slide09_model|slide01_model_layer|ai_cover_model|sample_model_profile)/i.test(html);
-        const hasRightImage = /absolute right-0[\s\S]*?<img/i.test(html);
-        const useWhiteDetail = !forceSignature && (isDark || isBlush || (hasRightImage && !hasRightFace));
-
-        const img = document.createElement('img');
-        img.src = useWhiteDetail ? 'img/friduchas_logo_white_detail.png' : 'img/friduchas_logo_signature.png';
-        const posClass = hasRightFace
-          ? (/IL RITOCCO/i.test(plain) ? 'slide-logo-safe-mid' : 'slide-logo-safe-left')
-          : '';
-        img.className = [
-          'slide-logo',
-          posClass,
-          useWhiteDetail ? 'slide-logo-on-color' : 'slide-logo-on-light'
-        ].filter(Boolean).join(' ');
-        img.alt = '';
-        img.setAttribute('aria-hidden', 'true');
-        stage.appendChild(img);
-      }
+      stage.innerHTML = def.render();
     }
   </script>
 </body>

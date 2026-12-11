@@ -87,43 +87,6 @@
       opacity: 1 !important;
       transform: scale(1.04);
     }
-    .slide-logo {
-      position: absolute;
-      right: 3.4cqw;
-      bottom: 2.8cqw;
-      width: 9.6cqw;
-      min-width: 92px;
-      max-width: 185px;
-      height: auto;
-      z-index: 30;
-      pointer-events: none;
-      user-select: none;
-    }
-    .slide-logo-safe-left {
-      right: auto;
-      left: 38.5cqw;
-      bottom: 2.0cqw;
-      width: 7.4cqw;
-      min-width: 72px;
-      max-width: 145px;
-    }
-    .slide-logo-safe-mid {
-      right: auto;
-      left: 44.5cqw;
-      bottom: 2.0cqw;
-      width: 7.4cqw;
-      min-width: 72px;
-      max-width: 145px;
-    }
-    .slide-logo-on-light {
-      opacity: 0.48;
-      mix-blend-mode: multiply;
-    }
-    .slide-logo-on-color {
-      opacity: 0.88;
-      mix-blend-mode: normal;
-      filter: drop-shadow(0 1px 1px rgba(0, 0, 0, 0.18));
-    }
   </style>
 </head>
 <body class="text-[#FDFBFC] antialiased min-h-screen flex flex-col selection:bg-[#D82572] selection:text-white">
@@ -262,37 +225,6 @@
 
     let currentSlide = 0;
 
-    function addFriduchasLogo(container, html) {
-      const plain = html
-        .replace(/<style[\s\S]*?<\/style>/gi, ' ')
-        .replace(/<[^>]*>/g, ' ')
-        .replace(/&[a-z]+;/gi, ' ')
-        .replace(/\s+/g, ' ');
-      if (/friduchas|master pmu|academy/i.test(plain)) return;
-
-      const forceSignature = /data-logo="signature"/i.test(html);
-      const isDark = /bg-\[#000000\]|bg-\[#1a1618\]|bg-\[#261c21\]|background-color:\s*#000000|background-color:\s*#0b090a/i.test(html);
-      const isBlush = /#F1B5CB|#f1b5cb/i.test(html);
-      const hasLeftPortrait = /<div class="w-\[(?:50|52|58)%\] h-full relative[\s\S]*?<img/i.test(html);
-      const hasRightFace = !hasLeftPortrait && /(?:slide03_clean_model|slide03_model_layer|slide05_macro_model|slide07_macro_eye|slide09_model|slide01_model_layer|ai_cover_model|sample_model_profile)/i.test(html);
-      const hasRightImage = /absolute right-0[\s\S]*?<img/i.test(html);
-      const useWhiteDetail = !forceSignature && (isDark || isBlush || (hasRightImage && !hasRightFace));
-
-      const img = document.createElement('img');
-      img.src = useWhiteDetail ? 'img/friduchas_logo_white_detail.png' : 'img/friduchas_logo_signature.png';
-      const posClass = hasRightFace
-        ? (/IL RITOCCO/i.test(plain) ? 'slide-logo-safe-mid' : 'slide-logo-safe-left')
-        : '';
-      img.className = [
-        'slide-logo',
-        posClass,
-        useWhiteDetail ? 'slide-logo-on-color' : 'slide-logo-on-light'
-      ].filter(Boolean).join(' ');
-      img.alt = '';
-      img.setAttribute('aria-hidden', 'true');
-      container.appendChild(img);
-    }
-
     function renderActiveSlide(idx) {
       if (idx < 0) idx = 0;
       if (idx >= slideDefinitions.length) idx = slideDefinitions.length - 1;
@@ -302,7 +234,6 @@
       const viewport = document.getElementById('slide-viewport');
       const html = def.render();
       viewport.innerHTML = html;
-      addFriduchasLogo(viewport, html);
 
       document.getElementById('counter').innerText = `${String(idx + 1).padStart(2, '0')} / ${String(slideDefinitions.length).padStart(2, '0')}`;
       document.getElementById('slide-num-badge').innerText = `SLIDE ${String(idx + 1).padStart(2, '0')}`;
@@ -315,7 +246,6 @@
       const compareGen = document.getElementById('compare-generated');
       if (compareGen) {
         compareGen.innerHTML = html;
-        addFriduchasLogo(compareGen, html);
       }
       const compareImg = document.getElementById('compare-ref-img');
       if (compareImg) compareImg.src = def.refCrop;

@@ -2589,7 +2589,7 @@ window.slideDefinitions = [
     desc: 'Tabella decisionale per pelle, fototipo e aspettativa: pelo, powder o combo.',
     thumb: 'img/ai_cover_model.jpg',
     refCrop: 'ref_crops/ref_slide_03.png',
-    render: () => `<div data-logo="signature" class="w-full h-full bg-[#faf7f2] relative flex select-none overflow-hidden text-[#171412]">
+    render: () => `<div class="w-full h-full bg-[#faf7f2] relative flex select-none overflow-hidden text-[#171412]">
             <div class="absolute right-0 top-0 bottom-0 w-[44%] bg-[#f5c8da] z-0 pointer-events-none cut-slide1-pink"></div>
             <div class="absolute right-0 top-0 bottom-0 w-[41%] overflow-hidden z-10 pointer-events-none cut-slide1-photo">
               <img src="img/ai_cover_model.jpg" class="w-full h-full object-cover" style="object-position: 50% 22%; filter: brightness(1.02) contrast(1.02) saturate(0.96);" alt="Ritratto beauty per scelta della tecnica">
