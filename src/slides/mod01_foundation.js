@@ -597,7 +597,7 @@ function buildMod01Slides(pres) {
     leadText: 'Ogni livello di rischio biologico richiede il corretto trattamento delle superfici e degli strumenti.',
     colA: {
       badge: 'DISTRUZIONE TOTALE',
-      title: 'Sterilizzazione (Spore & Virus)',
+      title: 'Sterilizzazione (Spore e Virus)',
       isHighlighted: true,
       rows: [
         { label: 'DEFINIZIONE', value: 'Eliminazione assoluta di TUTTI i microrganismi viventi, incluse le spore' },

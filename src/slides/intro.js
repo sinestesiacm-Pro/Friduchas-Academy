@@ -14,12 +14,12 @@ function buildIntroSlides(pres) {
     imagePath: img('sample_cover.jpg')
   });
 
-  // Slide 02: Disclaimer & Copyright (L8 Statement Dark)
+  // Slide 02: Disclaimer e Copyright (L8 Statement Dark)
   layouts.createStatementSlide(pres, {
     mode: 'dark',
     moduleName: 'INTRODUZIONE • TUTELA E COPYRIGHT',
     slideNum: '02',
-    eyebrow: 'PROPRIETÀ INTELLETTUALE & DISCLAIMER',
+    eyebrow: 'PROPRIETÀ INTELLETTUALE E DISCLAIMER',
     quote: 'La formazione è un bene prezioso:\n*rispetta il lavoro,*\n*custodisci il valore.*',
     subtext: 'Il presente materiale didattico è di esclusiva proprietà di Friduchas Academy. È vietata qualsiasi riproduzione, distribuzione o diffusione non autorizzata. Le nozioni mediche ed estetiche fornite hanno scopo didattico e formativo professionale.',
     bottomTag: 'FRIDUCHAS ACADEMY • TUTELA LEGALE',
@@ -59,11 +59,11 @@ function buildIntroSlides(pres) {
     moduleName: 'INTRODUZIONE • INDICE GENERALE',
     slideNum: '05',
     items: [
-      'Modulo 1 — Foundation: Anatomia, Pigmenti & Sicurezza',
-      'Modulo 2 — Brows Specialist: Visagismo, Pelo & Powder',
-      'Modulo 3 — Lips Specialist: Lip Blush & Neutralizzazione',
-      'Modulo 4 — Eyes Specialist: Infracigliare & Sfumato',
-      'Modulo 5 — Business, Fotografia Macro & Carriera'
+      'Modulo 1 — Foundation: Anatomia, Pigmenti e Sicurezza',
+      'Modulo 2 — Brows Specialist: Visagismo, Pelo e Powder',
+      'Modulo 3 — Lips Specialist: Lip Blush e Neutralizzazione',
+      'Modulo 4 — Eyes Specialist: Infracigliare e Sfumato',
+      'Modulo 5 — Business, Fotografia Macro e Carriera'
     ],
     imagePath: img('sample_texture.jpg')
   });

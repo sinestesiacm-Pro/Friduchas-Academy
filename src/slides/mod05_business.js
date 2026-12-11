@@ -1,4 +1,4 @@
-// src/slides/mod05_business.js — Modulo 5: Business, Carriera & Chiusura
+// src/slides/mod05_business.js — Modulo 5: Business, Carriera e Chiusura
 const layouts = require('../layouts');
 const path = require('path');
 
@@ -11,7 +11,7 @@ function buildMod05Slides(pres) {
     eyebrow: 'MODULO 5 • IMPRESA E SUCCESSO',
     title: 'Business, Branding\ne *Carriera*',
     description: 'La mentalità imprenditoriale, fotografia beauty con lenti polarizzate, social media strategy, pricing premium e fidelizzazione.',
-    moduleName: 'MODULO 5 — BUSINESS & CARRIERA',
+    moduleName: 'MODULO 5 — BUSINESS E CARRIERA',
     slideNum: '95',
     imagePath: img('sample_cover.jpg')
   });
@@ -19,7 +19,7 @@ function buildMod05Slides(pres) {
   // Slide 96: La Mentalità Imprenditoriale (L4)
   layouts.createExplainSlide(pres, {
     title: 'La mentalità:\n*da operatrice a brand*',
-    moduleName: 'MODULO 5 — BUSINESS & CARRIERA',
+    moduleName: 'MODULO 5 — BUSINESS E CARRIERA',
     slideNum: '96',
     leadText: 'Essere un’artista straordinaria non basta se nessuno sa chi sei o quanto vali. Il successo del tuo studio dipende dall’armonia tra arte e strategia di impresa.',
     features: [
@@ -34,7 +34,7 @@ function buildMod05Slides(pres) {
   // Slide 97: Fotografia Macro e Illuminazione (L4)
   layouts.createExplainSlide(pres, {
     title: 'La Fotografia Beauty:\n*luci e lenti macro*',
-    moduleName: 'MODULO 5 — BUSINESS & CARRIERA',
+    moduleName: 'MODULO 5 — BUSINESS E CARRIERA',
     slideNum: '97',
     leadText: 'Una foto scadente sminuisce un lavoro stupendo. Una fotografia pulita, luminosa e nitida fa apparire il tuo studio un centro medico-estetico di lusso.',
     features: [
@@ -49,7 +49,7 @@ function buildMod05Slides(pres) {
   // Slide 98: Foto di Stock vs Portfolio Reale (L6)
   layouts.createCompareSlide(pres, {
     title: 'Comunicazione Social:\n*Improvvisazione vs Brand di Lusso*',
-    moduleName: 'MODULO 5 — BUSINESS & CARRIERA',
+    moduleName: 'MODULO 5 — BUSINESS E CARRIERA',
     slideNum: '98',
     leadText: 'La percezione visiva del tuo profilo Instagram determina la disponibilità della cliente a spendere per il tuo lavoro.',
     colA: {
@@ -81,7 +81,7 @@ function buildMod05Slides(pres) {
   // Slide 99: Politica di Prezzo (Pricing Strategy) (L4)
   layouts.createExplainSlide(pres, {
     title: 'Pricing Strategy:\n*mai svendere il tuo talento*',
-    moduleName: 'MODULO 5 — BUSINESS & CARRIERA',
+    moduleName: 'MODULO 5 — BUSINESS E CARRIERA',
     slideNum: '99',
     leadText: 'Il prezzo non è solo un numero: è il primo segnale di qualità e sicurezza che trasmetti al mercato.',
     features: [
@@ -96,7 +96,7 @@ function buildMod05Slides(pres) {
   // Slide 100: Prezzo Low-Cost vs Posizionamento Premium (L6)
   layouts.createCompareSlide(pres, {
     title: 'La Trappola del Low-Cost\n*vs Posizionamento Premium*',
-    moduleName: 'MODULO 5 — BUSINESS & CARRIERA',
+    moduleName: 'MODULO 5 — BUSINESS E CARRIERA',
     slideNum: '100',
     leadText: 'Scegliere a quale fascia di mercato rivolgersi cambia radicalmente la serenità e il fatturato della tua attività.',
     colA: {
@@ -128,7 +128,7 @@ function buildMod05Slides(pres) {
   // Slide 101: La Gestione della Cliente Ansiosa (L4)
   layouts.createExplainSlide(pres, {
     title: 'Gestire le emozioni:\n*la cliente ansiosa*',
-    moduleName: 'MODULO 5 — BUSINESS & CARRIERA',
+    moduleName: 'MODULO 5 — BUSINESS E CARRIERA',
     slideNum: '101',
     leadText: 'Il volto è la parte più intima dell’identità. Durante i giorni di desquamazione e ghost phase, la cliente può essere presa dall’ansia.',
     features: [
@@ -143,7 +143,7 @@ function buildMod05Slides(pres) {
   // Slide 102: Fidelizzazione e Richiamo Annuale (L4)
   layouts.createExplainSlide(pres, {
     title: 'La Fidelizzazione:\n*il richiamo annuale*',
-    moduleName: 'MODULO 5 — BUSINESS & CARRIERA',
+    moduleName: 'MODULO 5 — BUSINESS E CARRIERA',
     slideNum: '102',
     leadText: 'Una cliente soddisfatta di dermopigmentazione è una cliente per la vita. Il richiamo annuale garantisce stabilità economica costante allo studio.',
     features: [

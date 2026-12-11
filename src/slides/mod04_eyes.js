@@ -173,7 +173,7 @@ function buildMod04Slides(pres) {
     eyebrow: 'IL MAGNETISMO DELLO SGUARDO',
     quote: 'Negli occhi vive l’anima.\n*La tua precisione le dona*\n*una cornice eterna.*',
     subtext: 'Hai completato tutti i moduli tecnici di sopracciglia, labbra e occhi. Ora entriamo nell’ultimo fondamentale capitolo: trasformare la tua arte in un’attività professionale e di successo.',
-    bottomTag: 'FRIDUCHAS ACADEMY • PROSSIMO STEP: BUSINESS & CARRIERA',
+    bottomTag: 'FRIDUCHAS ACADEMY • PROSSIMO STEP: BUSINESS E CARRIERA',
     imagePath: img('sample_dark_model.jpg')
   });
 }
